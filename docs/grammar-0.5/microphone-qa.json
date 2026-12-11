@@ -1,0 +1,7 @@
+{
+  "reference": "She waters her plants every morning.",
+  "limitSeconds": 10,
+  "recognized": true,
+  "text": "¡La palabra se entendió!\n\nEl motor reconoció: «she waters her plants every morning».",
+  "syntheticInput": true
+}

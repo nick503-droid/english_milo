@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sh text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+public/models/phoneme-en.bin filter=lfs diff=lfs merge=lfs -text

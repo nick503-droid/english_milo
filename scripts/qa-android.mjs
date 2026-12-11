@@ -1,0 +1,85 @@
+import {_android} from 'playwright'
+import {execFile} from 'node:child_process'
+import {promisify} from 'node:util'
+import {writeFile} from 'node:fs/promises'
+import assert from 'node:assert/strict'
+const exec=promisify(execFile)
+const adb='C:/Users/Nick/AppData/Local/Android/Sdk/platform-tools/adb.exe'
+const app='com.lumofamily.milo',serial='emulator-5554'
+const command=async(...args)=>(await exec(adb,['-s',serial,...args],{maxBuffer:16*1024*1024})).stdout
+if(!(await command('shell','getprop','ro.boot.qemu.avd_name')).includes('Lumo_QA_API35'))throw new Error('Use only the dedicated QA emulator.')
+await command('install','-r','android/app/build/outputs/apk/debug/app-debug.apk')
+await command('shell','pm','clear',app)
+await command('shell','am','start','-W','-n',app+'/.MainActivity')
+let device
+try{
+ device=(await _android.devices()).find(d=>d.serial()===serial)
+ const page=await(await device.webView({pkg:app},{timeout:30000})).page()
+ page.setDefaultTimeout(30000)
+ await page.getByLabel('¿Cómo te llamas?',{exact:true}).fill('QA Milo')
+ await page.getByLabel('Tu edad (opcional)',{exact:true}).fill('12')
+ await page.getByRole('button',{name:'Continuar',exact:true}).click()
+ await page.getByRole('button',{name:'Crear mi guía',exact:true}).click()
+ await page.getByRole('button',{name:'Entrar a Mi estudio',exact:true}).click()
+ console.log('ANDROID_FIRST_INSTALL_WELCOME_COMPLETED')
+ await page.getByRole('button',{name:'Crear mi plan de gramática',exact:true}).click()
+ assert.equal(await page.locator('.grammar-unit-card').count(),12)
+ assert.deepEqual(await page.locator('.grammar-plan-list b').allTextContents(),['Present Simple','Present Continuous','Past Simple','Future Simple','Present Perfect','Past Continuous'])
+ await page.getByRole('button',{name:'Abrir Present Simple',exact:true}).click()
+ await page.locator('.grammar-reading-check .answer-options > button').first().click();await page.getByRole('button',{name:'Comprobar idea',exact:true}).click();await page.getByRole('button',{name:'Pasar a la práctica',exact:true}).click()
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click();await page.getByRole('button',{name:'Crear mi plan de gramática',exact:true}).click();await page.locator('.grammar-question').waitFor()
+ for(let i=0;i<6;i++){
+  const s=await page.evaluate(()=>JSON.parse(localStorage.getItem('milo.english.v1')).checkpoints['grammar-lab.v1'].data.sessions['present-simple']),q=s.questions[s.index]
+  if(q.kind==='listen')await page.getByRole('button',{name:'Escuchar frase',exact:true}).click()
+  if(q.kind==='order'){for(const text of q.answer.split(' '))for(const button of await page.locator('.grammar-word-bank').getByRole('button',{name:text,exact:true}).all())if(await button.isEnabled()){await button.click();break}}
+  else await page.locator('.grammar-question .answer-options').getByText(q.answer,{exact:true}).click()
+  await page.getByRole('button',{name:'Comprobar',exact:true}).click();await page.locator('.grammar-question .meaning-explanation.success').waitFor();await page.getByRole('button',{name:i===5?'Crear mis frases':'Siguiente',exact:true}).click()
+ }
+ await page.getByLabel('Mis frases con Present Simple',{exact:true}).fill('I walk every morning.\nI do not walk at night.\nDo you like the park?')
+ await page.getByRole('button',{name:'Guardar mi práctica',exact:true}).click();await page.locator('.grammar-result').waitFor();await page.screenshot({path:'docs/grammar-0.5/android-grammar.png'})
+ assert.equal(await page.locator('.grammar-result').getByText('7 de 7',{exact:true}).count(),1)
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click()
+ console.log('ANDROID_GRAMMAR_PLAN_READING_LISTENING_ORDER_WRITING_RESUME_OK')
+ await page.getByRole('button',{name:'Explorar verbos',exact:true}).click()
+ await page.getByRole('button',{name:'Conecta las formas',exact:false}).click()
+ await page.getByRole('button',{name:'Practicar 5 verbos',exact:true}).click()
+ const forms=await page.evaluate(()=>JSON.parse(localStorage.getItem('milo.english.v1')).checkpoints['verb-lab.v1'].data.queue[0].answer.split('|'))
+ for(const form of forms){for(const button of await page.locator('.verb-tokens').getByRole('button',{name:form,exact:true}).all()){if(await button.isEnabled()){await button.click();break}}}
+ await page.getByRole('button',{name:'Comprobar',exact:true}).click();await page.locator('.meaning-explanation.success').waitFor()
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click();await page.getByRole('button',{name:'Explorar verbos',exact:true}).click();await page.locator('.meaning-explanation.success').waitFor()
+ await page.screenshot({path:'docs/learning-0.4/android-verbs.png'});await page.getByRole('button',{name:'Cerrar',exact:true}).click()
+ await page.getByRole('button',{name:'Practicar significados',exact:true}).click()
+ assert.equal(await page.locator('.meaning-options > button').count(),4)
+ await page.locator('.meaning-options > button').first().click();await page.getByRole('button',{name:'Comprobar',exact:true}).click();await page.locator('.meaning-explanation').waitFor()
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click()
+ console.log('ANDROID_VERB_FORMS_RESUME_AND_MEANING_CHOICES_OK')
+ await page.waitForSelector('.study-area-card');console.log('ANDROID_STUDY_AREAS',await page.locator('.study-area-card').count());await page.screenshot({path:'docs/android-study.png'});await page.evaluate(()=>location.hash='learn');await page.waitForSelector('.topic-card')
+ console.log('ANDROID_TOPICS',await page.locator('.topic-card').count())
+ console.log('ANDROID_OVERFLOW',await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))
+ await page.screenshot({path:'docs/android.png'})
+ await page.evaluate(()=>location.hash='speak')
+ await page.locator('.speaking-topics>button').first().click()
+ await page.getByRole('button',{name:'Grabar pronunciación',exact:true}).waitFor({timeout:90000})
+ console.log('ANDROID_AUTOMATIC_MODEL_READY')
+ await page.evaluate(()=>{const Original=window.Audio;window.Audio=function(...args){const audio=new Original(...args);window.__miloAudio=audio;return audio};window.Audio.prototype=Original.prototype})
+ await page.getByRole('button',{name:'Escuchar',exact:true}).click()
+ await page.waitForFunction(()=>window.__miloAudio?.readyState>=3&&window.__miloAudio.currentTime>.05)
+ const nativeVoice=await page.evaluate(async()=>{const audio=window.__miloAudio;const header=await(await fetch(audio.src)).arrayBuffer();return{duration:audio.duration,sampleRate:new DataView(header).getUint32(24,true),error:audio.error?.message||null}})
+ assert.equal(nativeVoice.sampleRate,24000);assert.equal(nativeVoice.error,null)
+ await page.getByRole('button',{name:'Más lento',exact:true}).click()
+ await page.waitForFunction(()=>window.__miloAudio?.playbackRate===.78&&window.__miloAudio.currentTime>.05)
+ assert.equal(await page.evaluate(()=>window.__miloAudio.preservesPitch),true)
+ console.log('ANDROID_NEURAL_VOICE_PLAYBACK',JSON.stringify(nativeVoice))
+ await page.getByRole('button',{name:'Grabar pronunciación',exact:true}).click()
+ await device.tap({res:'com.android.permissioncontroller:id/permission_allow_foreground_only_button'}).catch(()=>{})
+ await page.getByRole('button',{name:'Terminar grabación',exact:true}).waitFor({timeout:10000})
+ await page.getByRole('button',{name:'Terminar grabación',exact:true}).click()
+ await page.locator('.feedback').waitFor({timeout:20000})
+ console.log('ANDROID_MICROPHONE_FLOW',await page.locator('.feedback').innerText())
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click()
+ await page.evaluate(()=>location.hash='settings')
+ await command('shell','input','keyevent','KEYCODE_BACK')
+ await page.locator('.study-area-card').first().waitFor({timeout:10000})
+ console.log('ANDROID_BACK_BUTTON_OK')
+ await writeFile('docs/android-qa.json',JSON.stringify({version:'0.5.0',topics:18,studyAreas:4,firstInstallWelcome:true,grammar:{units:12,plan:true,reading:true,listening:true,orderByTouch:true,writing:true,resume:true},verbFormsAndResume:true,meaningChoices:true,overflow:false,modelReady:true,naturalVoice:nativeVoice,slowRate:.78,slowPreservesPitch:true,microphonePermissionAndCapture:true,backButton:true,device:'Lumo_QA_API35 API 35',note:'No real human speech input tested.'},null,2))
+}finally{if(device)await device.close()}

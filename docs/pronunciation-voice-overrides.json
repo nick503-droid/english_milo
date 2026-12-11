@@ -1,0 +1,787 @@
+{
+  "neighborhood": {
+    "voice": "am_michael",
+    "previousFit": 0.778,
+    "dictionaryPhoneFit": 1.0
+  },
+  "spacious": {
+    "voice": "am_michael",
+    "previousFit": 0.714,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cheese": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cook": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "store": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cat": {
+    "voice": "af_bella",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "tree": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hand": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "eyes": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "happy": {
+    "voice": "am_michael",
+    "previousFit": 0.25,
+    "dictionaryPhoneFit": 1.0
+  },
+  "breathe": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cash": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "book": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "phone": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "breakthrough": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "meanwhile": {
+    "voice": "am_michael",
+    "previousFit": 0.571,
+    "dictionaryPhoneFit": 1.0
+  },
+  "dance": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "draw": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "I": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "you": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "he": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "we": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "me": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "my": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "our": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "whose": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "have": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "do": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "want": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "know": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "take": {
+    "voice": "af_bella",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bring": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "leave": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "choose": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "under": {
+    "voice": "am_michael",
+    "previousFit": 0.6,
+    "dictionaryPhoneFit": 1.0
+  },
+  "between": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "above": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "two": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "small": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "new": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "old": {
+    "voice": "am_michael",
+    "previousFit": 0.25,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bad": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "meaningful": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "mean": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "let": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "meet": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "build": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "speak": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "shoot": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "show": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "catch": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bite": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "blow": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "feed": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bleed": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hang": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "lead": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "ring": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "freeze": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "weep": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "beat": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cast": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "flee": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "tread": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "weave": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "wring": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "lean": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "leap": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "add": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "commute": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "decrease": {
+    "voice": "af_bella",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hook": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "last": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "mock": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "rent": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "support": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "furniture": {
+    "voice": "af_bella",
+    "previousFit": 0.625,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bag": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "game": {
+    "voice": "af_bella",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "in": {
+    "voice": "af_bella",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "give": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "grow": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "prove": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cherish": {
+    "voice": "am_michael",
+    "previousFit": 0.6,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bread": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "boil": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "landmark": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bus": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hiking": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "she": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "need": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "keep": {
+    "voice": "af_bella",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "three": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hurt": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "steal": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "teach": {
+    "voice": "af_bella",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bear": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "spin": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "spell": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bake": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "yield": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "these": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "green": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "tea": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "sun": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cup": {
+    "voice": "af_bella",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "moon": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "blue": {
+    "voice": "am_michael",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "red": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "fan": {
+    "voice": "af_bella",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "leaf": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "long": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "soup": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "zip": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "zoo": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "pea": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "girl": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "this": {
+    "voice": "af_sarah",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "sheep": {
+    "voice": "af_nicole",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hat": {
+    "voice": "af_sarah",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "van": {
+    "voice": "af_sarah",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "park": {
+    "voice": "af_nicole",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "school": {
+    "voice": "af_nicole",
+    "previousFit": 0.25,
+    "dictionaryPhoneFit": 1.0
+  },
+  "shop": {
+    "voice": "af_nicole",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "path": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "tooth": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "north": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "pink": {
+    "voice": "af_bella",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "gift": {
+    "voice": "af_nicole",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "jump": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "fun": {
+    "voice": "af_bella",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "love": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "glove": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "look": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "wood": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "wool": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "cookie": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "room": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "spoon": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "shoe": {
+    "voice": "am_michael",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "move": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "desk": {
+    "voice": "af_nicole",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "left": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "five": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "laugh": {
+    "voice": "am_michael",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "safe": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "bridge": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "home": {
+    "voice": "af_sarah",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "hill": {
+    "voice": "af_sarah",
+    "previousFit": 0.333,
+    "dictionaryPhoneFit": 1.0
+  },
+  "wave": {
+    "voice": "am_puck",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "wish": {
+    "voice": "am_michael",
+    "previousFit": 0.667,
+    "dictionaryPhoneFit": 1.0
+  },
+  "city": {
+    "voice": "af_sarah",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  },
+  "class": {
+    "voice": "am_michael",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "face": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "puppy": {
+    "voice": "af_bella",
+    "previousFit": 0.75,
+    "dictionaryPhoneFit": 1.0
+  },
+  "shirt": {
+    "voice": "af_bella",
+    "previousFit": 0,
+    "dictionaryPhoneFit": 1.0
+  },
+  "purple": {
+    "voice": "af_nicole",
+    "previousFit": 0.5,
+    "dictionaryPhoneFit": 1.0
+  }
+}

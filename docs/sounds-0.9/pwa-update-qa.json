@@ -1,0 +1,6 @@
+{
+  "autoReloadAfterActivation": true,
+  "deferredWhileEditing": true,
+  "profilePreserved": true,
+  "syntheticWorkerLifecycle": true
+}

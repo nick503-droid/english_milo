@@ -1,0 +1,2928 @@
+{
+  "syntheticOnly": true,
+  "humanAccuracyMeasured": false,
+  "results": [
+    {
+      "text": "think",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "θ",
+        "ɪ",
+        "ŋ",
+        "k"
+      ]
+    },
+    {
+      "text": "three",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "θ",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "bath",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "æ",
+        "θ"
+      ]
+    },
+    {
+      "text": "thin",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "θ",
+        "ɪ",
+        "n"
+      ]
+    },
+    {
+      "text": "thick",
+      "score": 30,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "æ",
+        "i"
+      ]
+    },
+    {
+      "text": "math",
+      "score": 65,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "m",
+        "æ",
+        "s"
+      ]
+    },
+    {
+      "text": "path",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "r",
+        "æ",
+        "s"
+      ]
+    },
+    {
+      "text": "tooth",
+      "score": 64,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "t",
+        "u",
+        "w",
+        "ɪ",
+        "θ"
+      ]
+    },
+    {
+      "text": "teeth",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "i",
+        "θ"
+      ]
+    },
+    {
+      "text": "north",
+      "score": 78,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "n",
+        "ɔ",
+        "r",
+        "s"
+      ]
+    },
+    {
+      "text": "healthy",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ɛ",
+        "l",
+        "θ",
+        "i"
+      ]
+    },
+    {
+      "text": "birthday",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ə",
+        "r",
+        "θ",
+        "d",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "these",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ð",
+        "i",
+        "z"
+      ]
+    },
+    {
+      "text": "weather",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɛ",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "together",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "ə",
+        "g",
+        "ɛ",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "mother",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "ə",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "father",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "ɑ",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "brother",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "ə",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "another",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "n",
+        "ə",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "other",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "feather",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "ɛ",
+        "ð",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "breathe",
+      "score": 77,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ə",
+        "r",
+        "i",
+        "ð"
+      ]
+    },
+    {
+      "text": "smooth",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "m",
+        "u",
+        "ð"
+      ]
+    },
+    {
+      "text": "clothing",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "l",
+        "o",
+        "ʊ",
+        "ð",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "ship",
+      "score": 90,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "ɪ",
+        "p"
+      ]
+    },
+    {
+      "text": "sister",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɪ",
+        "s",
+        "t",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "sit",
+      "score": 94,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɪ",
+        "t"
+      ]
+    },
+    {
+      "text": "milk",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "ɪ",
+        "l",
+        "k"
+      ]
+    },
+    {
+      "text": "pink",
+      "score": 70,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ɪ",
+        "ŋ",
+        "k",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "six",
+      "score": 33,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ɪ",
+        "z",
+        "ɛ",
+        "k",
+        "s",
+        "ə"
+      ]
+    },
+    {
+      "text": "gift",
+      "score": 73,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "g",
+        "ɛ",
+        "f",
+        "t"
+      ]
+    },
+    {
+      "text": "kitchen",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ɪ",
+        "ʧ",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "window",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɪ",
+        "n",
+        "d",
+        "o",
+        "ʊ"
+      ]
+    },
+    {
+      "text": "winter",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɪ",
+        "n",
+        "t",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "picture",
+      "score": 83,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ɪ",
+        "k",
+        "ʃ",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "busy",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ɪ",
+        "z",
+        "i"
+      ]
+    },
+    {
+      "text": "sheep",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "i",
+        "p"
+      ]
+    },
+    {
+      "text": "green",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "g",
+        "r",
+        "i",
+        "n"
+      ]
+    },
+    {
+      "text": "tea",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "i"
+      ]
+    },
+    {
+      "text": "see",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "i"
+      ]
+    },
+    {
+      "text": "tree",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "feet",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "i",
+        "t"
+      ]
+    },
+    {
+      "text": "meet",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "i",
+        "t"
+      ]
+    },
+    {
+      "text": "beach",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "i",
+        "ʧ"
+      ]
+    },
+    {
+      "text": "happy",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "æ",
+        "p",
+        "i"
+      ]
+    },
+    {
+      "text": "key",
+      "score": 4,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p"
+      ]
+    },
+    {
+      "text": "people",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "p",
+        "i",
+        "p",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "cheese",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "i",
+        "z"
+      ]
+    },
+    {
+      "text": "cat",
+      "score": 95,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "æ",
+        "t"
+      ]
+    },
+    {
+      "text": "bag",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "æ",
+        "g"
+      ]
+    },
+    {
+      "text": "hat",
+      "score": 93,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "æ",
+        "t"
+      ]
+    },
+    {
+      "text": "apple",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "æ",
+        "p",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "hand",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "æ",
+        "n",
+        "d"
+      ]
+    },
+    {
+      "text": "map",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "æ",
+        "p"
+      ]
+    },
+    {
+      "text": "black",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "l",
+        "æ",
+        "k"
+      ]
+    },
+    {
+      "text": "snack",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "n",
+        "ɑ",
+        "k"
+      ]
+    },
+    {
+      "text": "family",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "æ",
+        "m",
+        "ə",
+        "l",
+        "i"
+      ]
+    },
+    {
+      "text": "rabbit",
+      "score": 78,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "r",
+        "æ",
+        "b",
+        "t"
+      ]
+    },
+    {
+      "text": "sand",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɛ",
+        "æ",
+        "n",
+        "d"
+      ]
+    },
+    {
+      "text": "sun",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "cup",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ə",
+        "p"
+      ]
+    },
+    {
+      "text": "run",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "bus",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ə",
+        "s"
+      ]
+    },
+    {
+      "text": "duck",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "d",
+        "ɑ",
+        "ɔ",
+        "k"
+      ]
+    },
+    {
+      "text": "jump",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "ʤ",
+        "ə",
+        "m",
+        "p"
+      ]
+    },
+    {
+      "text": "lunch",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ə",
+        "n",
+        "ʧ"
+      ]
+    },
+    {
+      "text": "fun",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "f",
+        "a",
+        "ɪ",
+        "n"
+      ]
+    },
+    {
+      "text": "love",
+      "score": 78,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ə",
+        "v",
+        "z"
+      ]
+    },
+    {
+      "text": "glove",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "g",
+        "l",
+        "ə",
+        "v",
+        "z"
+      ]
+    },
+    {
+      "text": "Monday",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "ə",
+        "n",
+        "d",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "about",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "b",
+        "a",
+        "ʊ",
+        "t"
+      ]
+    },
+    {
+      "text": "away",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "w",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "sofa",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "o",
+        "ʊ",
+        "f",
+        "ə"
+      ]
+    },
+    {
+      "text": "banana",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ə",
+        "n",
+        "æ",
+        "n",
+        "ə"
+      ]
+    },
+    {
+      "text": "support",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ə",
+        "p",
+        "ɔ",
+        "r",
+        "t"
+      ]
+    },
+    {
+      "text": "around",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "r",
+        "a",
+        "ʊ",
+        "n",
+        "d"
+      ]
+    },
+    {
+      "text": "alone",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "l",
+        "o",
+        "ʊ",
+        "n"
+      ]
+    },
+    {
+      "text": "today",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "ə",
+        "d",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "pencil",
+      "score": 84,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ɪ",
+        "n",
+        "s",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "open",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "o",
+        "ʊ",
+        "p",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "animal",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "æ",
+        "n",
+        "ə",
+        "m",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "camera",
+      "score": 81,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "k",
+        "æ",
+        "m",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "book",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ʊ",
+        "k"
+      ]
+    },
+    {
+      "text": "pull",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ʊ",
+        "l"
+      ]
+    },
+    {
+      "text": "foot",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "ʊ",
+        "t"
+      ]
+    },
+    {
+      "text": "good",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "g",
+        "ʊ",
+        "d"
+      ]
+    },
+    {
+      "text": "look",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ə",
+        "k",
+        "i"
+      ]
+    },
+    {
+      "text": "cook",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ʊ",
+        "k"
+      ]
+    },
+    {
+      "text": "wood",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "w",
+        "a",
+        "ɪ",
+        "d"
+      ]
+    },
+    {
+      "text": "wool",
+      "score": 67,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɛ",
+        "l"
+      ]
+    },
+    {
+      "text": "push",
+      "score": 63,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ɪ",
+        "i"
+      ]
+    },
+    {
+      "text": "sugar",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "ʊ",
+        "g",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "cookie",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ʊ",
+        "k"
+      ]
+    },
+    {
+      "text": "woman",
+      "score": 80,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɪ",
+        "m",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "moon",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "u",
+        "n"
+      ]
+    },
+    {
+      "text": "blue",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "l",
+        "u"
+      ]
+    },
+    {
+      "text": "food",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "u",
+        "d"
+      ]
+    },
+    {
+      "text": "school",
+      "score": 61,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "s",
+        "k",
+        "u",
+        "b",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "room",
+      "score": 67,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "r",
+        "l",
+        "m"
+      ]
+    },
+    {
+      "text": "spoon",
+      "score": 79,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "s",
+        "p",
+        "u",
+        "n"
+      ]
+    },
+    {
+      "text": "shoe",
+      "score": 54,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "ɛ"
+      ]
+    },
+    {
+      "text": "fruit",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "r",
+        "u",
+        "t"
+      ]
+    },
+    {
+      "text": "juice",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "u",
+        "s"
+      ]
+    },
+    {
+      "text": "soup",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "u",
+        "p"
+      ]
+    },
+    {
+      "text": "move",
+      "score": 77,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "m",
+        "u",
+        "v",
+        "z"
+      ]
+    },
+    {
+      "text": "two",
+      "score": 94,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "u"
+      ]
+    },
+    {
+      "text": "red",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "ɛ",
+        "d"
+      ]
+    },
+    {
+      "text": "head",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ɛ",
+        "d"
+      ]
+    },
+    {
+      "text": "friend",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "r",
+        "ɛ",
+        "n",
+        "d"
+      ]
+    },
+    {
+      "text": "bed",
+      "score": 67,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "b",
+        "æ",
+        "d"
+      ]
+    },
+    {
+      "text": "desk",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "d",
+        "ə",
+        "s",
+        "k"
+      ]
+    },
+    {
+      "text": "egg",
+      "score": 23,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "æ"
+      ]
+    },
+    {
+      "text": "left",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "l",
+        "ɛ",
+        "f",
+        "t"
+      ]
+    },
+    {
+      "text": "ten",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "ɛ",
+        "n"
+      ]
+    },
+    {
+      "text": "yellow",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "j",
+        "ɛ",
+        "l",
+        "o",
+        "ʊ"
+      ]
+    },
+    {
+      "text": "breakfast",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "ɛ",
+        "k",
+        "f",
+        "ə",
+        "s",
+        "t"
+      ]
+    },
+    {
+      "text": "ready",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "ɛ",
+        "d",
+        "i"
+      ]
+    },
+    {
+      "text": "letter",
+      "score": 85,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "l",
+        "ɛ",
+        "t",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "rain",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "e",
+        "ɪ",
+        "n"
+      ]
+    },
+    {
+      "text": "river",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "ɪ",
+        "v",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "road",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "o",
+        "ʊ",
+        "d"
+      ]
+    },
+    {
+      "text": "bread",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "ɛ",
+        "d"
+      ]
+    },
+    {
+      "text": "brown",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "a",
+        "ʊ",
+        "n"
+      ]
+    },
+    {
+      "text": "train",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "r",
+        "e",
+        "ɪ",
+        "n"
+      ]
+    },
+    {
+      "text": "van",
+      "score": 94,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "v",
+        "æ",
+        "n"
+      ]
+    },
+    {
+      "text": "seven",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɛ",
+        "v",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "leave",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "i",
+        "v"
+      ]
+    },
+    {
+      "text": "very",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "v",
+        "ɛ",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "visit",
+      "score": 78,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "v",
+        "ɪ",
+        "z",
+        "t"
+      ]
+    },
+    {
+      "text": "voice",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "v",
+        "ɔ",
+        "ɪ",
+        "s"
+      ]
+    },
+    {
+      "text": "five",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "f",
+        "a",
+        "ɪ",
+        "v",
+        "z"
+      ]
+    },
+    {
+      "text": "over",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "o",
+        "ʊ",
+        "v",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "every",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ɛ",
+        "v",
+        "ə",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "never",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "n",
+        "ɛ",
+        "v",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "travel",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "r",
+        "æ",
+        "v",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "fan",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "f",
+        "æ",
+        "n"
+      ]
+    },
+    {
+      "text": "coffee",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ɔ",
+        "f",
+        "i"
+      ]
+    },
+    {
+      "text": "leaf",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "i",
+        "f"
+      ]
+    },
+    {
+      "text": "photo",
+      "score": 81,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "o",
+        "ʊ",
+        "d",
+        "o",
+        "ʊ"
+      ]
+    },
+    {
+      "text": "phone",
+      "score": 73,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "o",
+        "ʊ",
+        "n"
+      ]
+    },
+    {
+      "text": "giraffe",
+      "score": 88,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "ə",
+        "r",
+        "æ",
+        "l"
+      ]
+    },
+    {
+      "text": "laugh",
+      "score": 62,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "l",
+        "æ",
+        "f",
+        "s"
+      ]
+    },
+    {
+      "text": "safe",
+      "score": 74,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "shoes",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "u",
+        "z"
+      ]
+    },
+    {
+      "text": "English",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ɪ",
+        "ŋ",
+        "g",
+        "l",
+        "ɪ",
+        "ʃ"
+      ]
+    },
+    {
+      "text": "shop",
+      "score": 52,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "ʃ",
+        "ɑ",
+        "b"
+      ]
+    },
+    {
+      "text": "short",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "ɔ",
+        "r",
+        "t"
+      ]
+    },
+    {
+      "text": "shell",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "ɛ",
+        "l"
+      ]
+    },
+    {
+      "text": "shine",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "a",
+        "ɪ",
+        "n"
+      ]
+    },
+    {
+      "text": "shower",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʃ",
+        "a",
+        "ʊ",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "brush",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "ə",
+        "ʃ"
+      ]
+    },
+    {
+      "text": "dish",
+      "score": 67,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "d",
+        "æ",
+        "ʃ"
+      ]
+    },
+    {
+      "text": "wash",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɑ",
+        "ʃ"
+      ]
+    },
+    {
+      "text": "ocean",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "o",
+        "ʊ",
+        "ʃ",
+        "ɛ",
+        "n"
+      ]
+    },
+    {
+      "text": "chair",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "ɛ",
+        "r"
+      ]
+    },
+    {
+      "text": "child",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "a",
+        "ɪ",
+        "l",
+        "d"
+      ]
+    },
+    {
+      "text": "chicken",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "ɪ",
+        "k",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "chocolate",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "ɔ",
+        "k",
+        "l",
+        "ə",
+        "t"
+      ]
+    },
+    {
+      "text": "teacher",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "i",
+        "ʧ",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "watch",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɔ",
+        "ʧ"
+      ]
+    },
+    {
+      "text": "catch",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "æ",
+        "ʧ"
+      ]
+    },
+    {
+      "text": "cherry",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʧ",
+        "ɛ",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "jam",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "æ",
+        "m"
+      ]
+    },
+    {
+      "text": "page",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "p",
+        "e",
+        "ɪ",
+        "ʤ"
+      ]
+    },
+    {
+      "text": "jacket",
+      "score": 77,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "ɑ",
+        "k",
+        "ə",
+        "t"
+      ]
+    },
+    {
+      "text": "job",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "ɑ",
+        "b"
+      ]
+    },
+    {
+      "text": "jeans",
+      "score": 77,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ʤ",
+        "e",
+        "n",
+        "z"
+      ]
+    },
+    {
+      "text": "giant",
+      "score": 87,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "ʤ",
+        "a",
+        "ɪ",
+        "ə",
+        "n",
+        "t"
+      ]
+    },
+    {
+      "text": "orange",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "ɔ",
+        "r",
+        "ɪ",
+        "n",
+        "ʤ"
+      ]
+    },
+    {
+      "text": "bridge",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "b",
+        "r",
+        "ɛ",
+        "ʤ"
+      ]
+    },
+    {
+      "text": "fridge",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "f",
+        "r",
+        "ɛ",
+        "ʤ"
+      ]
+    },
+    {
+      "text": "magic",
+      "score": 80,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "m",
+        "ɑ",
+        "ʤ",
+        "ɪ",
+        "k"
+      ]
+    },
+    {
+      "text": "sing",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "ring",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "long",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ɔ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "song",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɔ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "king",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "k",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "wing",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "swing",
+      "score": 97,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "w",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "spring",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "p",
+        "ə",
+        "r",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "strong",
+      "score": 79,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "t",
+        "r",
+        "ɔ"
+      ]
+    },
+    {
+      "text": "morning",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "ɔ",
+        "r",
+        "n",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "reading",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "r",
+        "e",
+        "d",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "swimming",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "w",
+        "ɪ",
+        "m",
+        "ɪ",
+        "ŋ"
+      ]
+    },
+    {
+      "text": "house",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "a",
+        "ʊ",
+        "s"
+      ]
+    },
+    {
+      "text": "home",
+      "score": 74,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "o",
+        "ʊ",
+        "m"
+      ]
+    },
+    {
+      "text": "hello",
+      "score": 87,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "h",
+        "æ",
+        "l",
+        "o",
+        "ʊ"
+      ]
+    },
+    {
+      "text": "help",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ɛ",
+        "l",
+        "p"
+      ]
+    },
+    {
+      "text": "horse",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ɔ",
+        "r",
+        "s"
+      ]
+    },
+    {
+      "text": "hungry",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ə",
+        "ŋ",
+        "g",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "text": "hill",
+      "score": 65,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ɪ",
+        "l"
+      ]
+    },
+    {
+      "text": "honey",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ə",
+        "n",
+        "i"
+      ]
+    },
+    {
+      "text": "holiday",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "h",
+        "ɑ",
+        "l",
+        "ɪ",
+        "d",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "water",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɑ",
+        "t",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "we",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "i"
+      ]
+    },
+    {
+      "text": "walk",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɔ",
+        "k"
+      ]
+    },
+    {
+      "text": "warm",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɔ",
+        "r",
+        "m"
+      ]
+    },
+    {
+      "text": "week",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "i",
+        "k"
+      ]
+    },
+    {
+      "text": "wave",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "w",
+        "e",
+        "ɪ",
+        "v",
+        "z"
+      ]
+    },
+    {
+      "text": "wish",
+      "score": 64,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ɛ",
+        "ʃ"
+      ]
+    },
+    {
+      "text": "swim",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "w",
+        "ɪ",
+        "m"
+      ]
+    },
+    {
+      "text": "sweet",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "w",
+        "i",
+        "t"
+      ]
+    },
+    {
+      "text": "sea",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "i"
+      ]
+    },
+    {
+      "text": "city",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ɛ",
+        "d",
+        "i"
+      ]
+    },
+    {
+      "text": "class",
+      "score": 75,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "l",
+        "æ",
+        "s"
+      ]
+    },
+    {
+      "text": "smile",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "m",
+        "a",
+        "ɪ",
+        "l"
+      ]
+    },
+    {
+      "text": "snake",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "n",
+        "e",
+        "ɪ",
+        "k"
+      ]
+    },
+    {
+      "text": "rice",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "a",
+        "ɪ",
+        "s"
+      ]
+    },
+    {
+      "text": "face",
+      "score": 76,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "v",
+        "e",
+        "ɪ",
+        "s"
+      ]
+    },
+    {
+      "text": "zoo",
+      "score": 98,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "z",
+        "u"
+      ]
+    },
+    {
+      "text": "rose",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "o",
+        "ʊ",
+        "z"
+      ]
+    },
+    {
+      "text": "music",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "m",
+        "j",
+        "u",
+        "z",
+        "ɪ",
+        "k"
+      ]
+    },
+    {
+      "text": "zebra",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "z",
+        "i",
+        "b",
+        "r",
+        "ə"
+      ]
+    },
+    {
+      "text": "zero",
+      "score": 84,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "z",
+        "i",
+        "ɪ",
+        "r",
+        "o",
+        "ʊ"
+      ]
+    },
+    {
+      "text": "easy",
+      "score": 0,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "d",
+        "j",
+        "u",
+        "s",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "nose",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "n",
+        "o",
+        "ʊ",
+        "z"
+      ]
+    },
+    {
+      "text": "please",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "p",
+        "l",
+        "i",
+        "z"
+      ]
+    },
+    {
+      "text": "eyes",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "a",
+        "ɪ",
+        "z"
+      ]
+    },
+    {
+      "text": "summer",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "ə",
+        "m",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "lemon",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ɛ",
+        "m",
+        "ə",
+        "n"
+      ]
+    },
+    {
+      "text": "robot",
+      "score": 96,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "r",
+        "o",
+        "ʊ",
+        "b",
+        "ɑ",
+        "t"
+      ]
+    },
+    {
+      "text": "table",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "e",
+        "ɪ",
+        "b",
+        "ə",
+        "l"
+      ]
+    },
+    {
+      "text": "number",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "n",
+        "ə",
+        "m",
+        "b",
+        "ə",
+        "r"
+      ]
+    },
+    {
+      "text": "park",
+      "score": 82,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ɑ",
+        "r",
+        "ɪ",
+        "k"
+      ]
+    },
+    {
+      "text": "play",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "p",
+        "l",
+        "e",
+        "ɪ"
+      ]
+    },
+    {
+      "text": "sleep",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "s",
+        "l",
+        "i",
+        "p"
+      ]
+    },
+    {
+      "text": "puppy",
+      "score": 73,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ə",
+        "b",
+        "i"
+      ]
+    },
+    {
+      "text": "bird",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "b",
+        "ə",
+        "r",
+        "d"
+      ]
+    },
+    {
+      "text": "girl",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "g",
+        "ə",
+        "r",
+        "l"
+      ]
+    },
+    {
+      "text": "turn",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "t",
+        "ə",
+        "r",
+        "n"
+      ]
+    },
+    {
+      "text": "word",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ə",
+        "r",
+        "d"
+      ]
+    },
+    {
+      "text": "work",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ə",
+        "r",
+        "k"
+      ]
+    },
+    {
+      "text": "world",
+      "score": 85,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "w",
+        "ə",
+        "r",
+        "ə",
+        "l",
+        "d"
+      ]
+    },
+    {
+      "text": "first",
+      "score": 84,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "v",
+        "ə",
+        "r",
+        "s",
+        "t"
+      ]
+    },
+    {
+      "text": "shirt",
+      "score": 41,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "ʃ",
+        "ʊ",
+        "r",
+        "ɛ",
+        "d"
+      ]
+    },
+    {
+      "text": "skirt",
+      "score": 84,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "ə",
+        "s",
+        "k",
+        "ə",
+        "r",
+        "t"
+      ]
+    },
+    {
+      "text": "nurse",
+      "score": 100,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "n",
+        "ə",
+        "r",
+        "s"
+      ]
+    },
+    {
+      "text": "purple",
+      "score": 64,
+      "passed": false,
+      "status": "scored",
+      "phones": [
+        "p",
+        "ə",
+        "r",
+        "b",
+        "l",
+        "m"
+      ]
+    },
+    {
+      "text": "learn",
+      "score": 99,
+      "passed": true,
+      "status": "scored",
+      "phones": [
+        "l",
+        "ə",
+        "r",
+        "n"
+      ]
+    }
+  ]
+}

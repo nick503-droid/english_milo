@@ -1,0 +1,33 @@
+import {test,expect} from '@playwright/test'
+
+test('verb library searches all forms, explains read and plays the past in context',async({page})=>{
+ await page.goto('/');await page.getByRole('button',{name:'Explorar verbos',exact:true}).click()
+ await page.getByRole('button',{name:'Todos',exact:true}).click();await page.getByRole('textbox',{name:'Buscar verbos'}).fill('read')
+ const entry=page.locator('.verb-entry').filter({has:page.locator('.verb-base',{hasText:/^read$/})})
+ await entry.locator('summary').click()
+ await expect(entry.locator('.verb-note')).toContainText('/red/')
+ await page.evaluate(()=>{const Original=window.Audio;window.Audio=function(...args:ConstructorParameters<typeof Audio>){const audio=new Original(...args);(window as any).__verbAudio=audio;return audio} as typeof Audio;window.Audio.prototype=Original.prototype})
+ await page.getByRole('button',{name:'Escuchar Pasado simple de read: read',exact:true}).click()
+ await page.waitForFunction(()=>(window as any).__verbAudio?.currentTime>.05)
+ expect(await page.evaluate(()=>(window as any).__verbAudio.error)).toBeNull()
+ await page.getByRole('button',{name:'Añadir a mi repaso',exact:true}).click();await expect(page.getByRole('status')).toContainText('read quedó en tu repaso')
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})
+
+test('verb meanings explain a mistake and context questions can be resumed',async({page})=>{
+ await page.goto('/');await page.getByRole('button',{name:'Explorar verbos',exact:true}).click()
+ await page.getByRole('button',{name:'Practicar 5 verbos',exact:true}).click()
+ const draft=await page.evaluate(()=>JSON.parse(localStorage.getItem('milo.english.v1')!).checkpoints['verb-lab.v1'].data)
+ const wrong=draft.queue[0].options.find((text:string)=>text!==draft.queue[0].answer)
+ await page.locator('.answer-options > button').filter({hasText:wrong}).click();await page.getByRole('button',{name:'Comprobar',exact:true}).click()
+ await expect(page.locator('.meaning-explanation')).toContainText('Mira cómo se conectan')
+ await page.getByRole('button',{name:'Biblioteca de verbos',exact:true}).click()
+ await page.getByRole('button',{name:'Completa una frase',exact:false}).click();await page.getByRole('button',{name:'Practicar 5 verbos',exact:true}).click()
+ await expect(page.locator('.verb-blank-sentence')).toContainText('___')
+ const answer=await page.evaluate(()=>JSON.parse(localStorage.getItem('milo.english.v1')!).checkpoints['verb-lab.v1'].data.queue[0].answer)
+ await page.locator('.answer-options > button').filter({hasText:answer}).click();await page.getByRole('button',{name:'Comprobar',exact:true}).click()
+ await expect(page.locator('.meaning-explanation.success')).toBeVisible()
+ await page.getByRole('button',{name:'Cerrar',exact:true}).click();await page.reload();await page.getByRole('button',{name:'Explorar verbos',exact:true}).click()
+ await expect(page.locator('.meaning-explanation.success')).toBeVisible()
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true)
+})

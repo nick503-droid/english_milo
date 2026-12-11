@@ -1,0 +1,15 @@
+{
+  "wordAudio": {
+    "src": "/audio/these.wav"
+  },
+  "removedFragmentButton": true,
+  "score": "100%",
+  "otherExamples": [
+    "weather",
+    "together"
+  ],
+  "highlightedLetters": true,
+  "browserBackReturnsToLibrary": true,
+  "errors": [],
+  "syntheticAudio": true
+}

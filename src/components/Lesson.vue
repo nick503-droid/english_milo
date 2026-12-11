@@ -1,0 +1,53 @@
+<script setup lang="ts">
+import { computed,ref,onBeforeUnmount,watch,toRefs,nextTick } from 'vue'
+import { Volume2,Snail,Mic,Square,ArrowRight,Check,RotateCcw,Upload,ShieldCheck,BookOpen } from 'lucide-vue-next'
+import type { Topic,Level,Word } from '../lib/content'
+import {recordWord,introduceWord,recordVoicePractice,state} from '../lib/learning'
+import {speak,stopAudio,audioState} from '../lib/audio'
+import {warmSpeech,startListening,stopListening,speechState,assessAudioFile} from '../lib/speech'
+import Mascot from './Mascot.vue'
+import {useCheckpoint} from '../lib/checkpoint'
+import type {PronunciationResult} from '../lib/pronunciation'
+import PronunciationFeedback from './PronunciationFeedback.vue'
+const props=defineProps<{topic:Topic;level:Level;initialMode?:string;review?:Word[];focusSound?:string}>();const emit=defineEmits<{close:[]}>()
+const words=computed(()=>props.review?.length?props.review:props.topic.words[props.level])
+const create=()=>({index:0,mode:props.initialMode||'learn',complete:false,correct:[] as string[]})
+const {session:l}=useCheckpoint('lesson.v2:'+props.topic.id+':'+props.level+':'+(props.initialMode||'learn'),create,v=>v.complete,(v):v is ReturnType<typeof create>=>Boolean(v&&typeof v==='object'&&Number.isInteger((v as ReturnType<typeof create>).index)&&(v as ReturnType<typeof create>).index>=0&&(v as ReturnType<typeof create>).index<words.value.length&&Array.isArray((v as ReturnType<typeof create>).correct)&&['learn','speak'].includes((v as ReturnType<typeof create>).mode)))
+const {index,mode,complete,correct}=toRefs(l)
+const feedbackPanel=ref<InstanceType<typeof PronunciationFeedback>>()
+const word=computed(()=>words.value[index.value]!);const result=ref<PronunciationResult|null>(null);const improvement=ref(0);const error=ref('');const recording=ref<string|null>(null);const busy=ref(false);const fileInput=ref<HTMLInputElement>();const reassurance=ref('');let alive=true
+const captureSeconds=computed(()=>Math.min(20,Math.max(8,Math.ceil(word.value.en.trim().split(/\s+/).length*1.1+3))))
+const listening=computed(()=>speechState.status==='listening');const processing=computed(()=>speechState.status==='processing');const loading=computed(()=>speechState.status==='loading');const requesting=computed(()=>speechState.status==='requesting');const lock=computed(()=>listening.value||processing.value||requesting.value||busy.value||(mode.value==='speak'&&loading.value))
+watch(mode,value=>{if(value==='speak')warmSpeech()},{immediate:true})
+function clear(){stopListening(true);stopAudio();result.value=null;error.value='';reassurance.value='';if(recording.value)URL.revokeObjectURL(recording.value);recording.value=null}
+function next(remember=false){if(lock.value)return;if(remember){introduceWord(word.value.id);if(!correct.value.includes(word.value.id))correct.value.push(word.value.id)}clear();if(index.value+1>=words.value.length)complete.value=true;else index.value++}
+function receive(assessment:PronunciationResult,url:string|null){if(!alive){if(url)URL.revokeObjectURL(url);return}if(recording.value)URL.revokeObjectURL(recording.value);recording.value=url;result.value=assessment;improvement.value=0;if(assessment.score!==null){const previous=state.voicePractice[word.value.id];improvement.value=previous?Math.max(0,assessment.score-previous.last):0;recordVoicePractice(word.value.id,assessment.score)}if(assessment.passed){recordWord(word.value.id,true);if(!correct.value.includes(word.value.id))correct.value.push(word.value.id)}void nextTick(()=>{if(alive)feedbackPanel.value?.$el?.scrollIntoView({block:'start',behavior:state.reducedMotion?'instant':'smooth'})})}
+function misunderstood(){reassurance.value='El modelo puede equivocarse, especialmente con acentos distintos o ruido. Tu progreso no disminuye. Compara tu grabación con la referencia y vuelve a probar cuando quieras.'}
+async function microphone(){error.value='';reassurance.value='';if(listening.value){stopListening();return}result.value=null;if(recording.value)URL.revokeObjectURL(recording.value);recording.value=null;busy.value=true;try{await startListening(receive,captureSeconds.value,word.value.en)}catch(e){if(alive)error.value=e instanceof Error?e.message:'No pudimos usar el micrófono.'}finally{busy.value=false}}
+async function upload(e:Event){const input=e.target as HTMLInputElement;const file=input.files?.[0];if(!file)return;stopAudio();busy.value=true;error.value='';reassurance.value='';result.value=null;try{const assessment=await assessAudioFile(file,word.value.en);receive(assessment.result,assessment.recording)}catch(e){if(alive)error.value=e instanceof Error?e.message:'No pudimos analizar el audio.'}finally{busy.value=false;input.value=''}}
+function switchMode(value:string){if(lock.value)return;clear();mode.value=value}
+function replay(){clear();index.value=0;complete.value=false;correct.value=[]}
+onBeforeUnmount(()=>{alive=false;clear()})
+</script>
+<template>
+<div v-if="complete" class="completion"><div class="completion-mascot"><Mascot mood="celebrate" :character="state.character" :still="state.reducedMotion"/></div><span class="eyebrow">UN PASO MÁS, A TU RITMO</span><h3>¡Buen trabajo!</h3><p>Practicaste {{words.length}} {{words.length===1?'palabra':'palabras'}}.<br/>{{correct.length}} {{correct.length===1?'explorada o practicada':'exploradas o practicadas'}} en esta sesión.</p><div class="button-row"><button class="btn secondary" @click="replay"><RotateCcw :size="17"/>Repasar otra vez</button><button class="btn primary" @click="emit('close')">Seguir explorando<ArrowRight :size="17"/></button></div></div>
+<div v-else class="lesson">
+  <div class="lesson-subhead"><span>{{topic.english}}</span><span>{{index+1}} de {{words.length}}</span></div><div class="progress-track"><div :style="{width:`${index/words.length*100}%`}"></div></div>
+  <div class="segmented lesson-tabs"><button :class="{selected:mode==='learn'}" :disabled="lock" @click="switchMode('learn')"><BookOpen :size="16"/>Aprender</button><button :class="{selected:mode==='speak'}" :disabled="lock" @click="switchMode('speak')"><Mic :size="16"/>Hablar</button></div>
+  <div class="word-stage"><div class="mini-mascot"><Mascot :mood="result?.passed?'celebrate':listening?'listening':'happy'" :character="state.character" :still="state.reducedMotion"/></div><span class="eyebrow">{{mode==='learn'?'ESCUCHA Y DESCUBRE':'ESCUCHA. RESPIRA. REPITE.'}}</span><h3 lang="en">{{word.en}}</h3><p class="word-translation">{{word.es}}</p><div class="button-row"><button class="btn audio-btn" :disabled="lock" @click="speak(word.en)"><Volume2 :size="18"/>Escuchar</button><button class="btn subtle" :disabled="lock" @click="speak(word.en,true)"><Snail :size="18"/>Más lento</button></div></div>
+  <div v-if="mode==='learn'" class="example-box"><span class="eyebrow">EN UNA FRASE</span><button class="example-audio" @click="speak(word.example)" aria-label="Escuchar frase"><Volume2 :size="17"/></button><p lang="en">{{word.example}}</p><span>{{word.translation}}</span></div>
+  <template v-else>
+    <div class="mic-area"><div v-if="listening" class="voice-bars" aria-hidden="true"><i v-for="i in 17" :key="i" :style="{height:`${8+Math.abs(Math.sin(i*2))*speechState.level*45}px`}"></i></div><button class="mic-button" :class="{recording:listening}" :disabled="loading||processing||requesting||busy" @click="microphone" :aria-label="listening?'Terminar grabación':requesting?'Abriendo micrófono':loading?'Dejando la voz lista':'Grabar pronunciación'"><Square v-if="listening" :size="24" fill="currentColor"/><Mic v-else :size="29"/></button><strong>{{loading?'Preparando tu entrenador de voz…':processing?'Comparando tus sonidos…':requesting||busy?'Abriendo el micrófono…':listening?'Te escucho. Tómate tu tiempo.':'Tu turno. Pulsa y pronuncia.'}}</strong><div v-if="loading" class="voice-loading-track" role="progressbar" :aria-valuenow="speechState.progress" aria-valuemin="0" aria-valuemax="100" aria-label="Preparando entrenador de pronunciación"><i :style="{width:`${speechState.progress}%`}"></i></div><p class="voice-capture-help">{{loading?'El entrenador viene incluido. La primera preparación puede tardar un momento.':processing?'Analizamos el audio, sonido por sonido, en este dispositivo.':requesting?'Permite el micrófono si tu dispositivo te lo pregunta.':listening?(speechState.autoStop?'Di solo la palabra. Terminaremos después de una pausa.':'Lee la frase y pulsa el cuadrado al terminar.'):'Habla con tu voz normal. No necesitas imitar un acento perfecto.'}}</p><p v-if="listening" class="mic-listening-caption">{{speechState.elapsed.toFixed(1)}} / {{captureSeconds}} s · {{speechState.hasSpeech?'Tu voz está llegando':'Esperando tu voz'}}</p></div>
+    <PronunciationFeedback v-if="result" ref="feedbackPanel" :key="word.id+recording" :result="result" :expected="word.en" :tip="word.tip" :still="state.reducedMotion" :best="state.voicePractice[word.id]?.best" :improvement="improvement" :focus-sound="focusSound"/>
+    <div v-if="result" class="speech-retry-actions"><button class="btn secondary" :disabled="lock" @click="microphone"><RotateCcw :size="16"/>{{result.passed?'Decirla otra vez':'Volver a intentar'}}</button><button v-if="!result.passed" class="text-link" :disabled="lock" @click="misunderstood">El sistema no me entendió</button></div>
+    <p v-if="reassurance" class="info-box" role="status">{{reassurance}}</p>
+    <details v-if="result&&!result.passed" class="speech-word-tip"><summary>Una pista para practicar esta palabra</summary><p>{{word.tip}}</p></details>
+
+    <div v-if="recording" class="recording-playback"><span>Tu grabación</span><audio :src="recording" controls @play="stopAudio" aria-label="Escuchar mi grabación"/></div>
+    <div class="voice-note"><ShieldCheck :size="16"/><span>Tu voz se analiza aquí y no se envía a un servidor. Una toma poco clara no cuenta como error.</span></div>
+    <button class="text-link upload-link" :disabled="lock" @click="fileInput?.click()"><Upload :size="14"/>O prueba con un audio de hasta 20 s</button><input ref="fileInput" type="file" accept="audio/*" hidden @change="upload"/>
+  </template>
+  <p v-if="error||(mode==='speak'&&speechState.error)||audioState.error" class="error-note" role="alert">{{error||(mode==='speak'?speechState.error:'')||audioState.error}}</p>
+  <footer class="lesson-footer"><span>{{mode==='learn'?'Descúbrela ahora. Recuérdala después sin mirar.':'Cada intento cuenta para aprender.'}}</span><button v-if="mode==='learn'" class="btn primary" @click="next(true)">Añadir al repaso<Check :size="18"/></button><button v-else class="btn primary" :disabled="lock" @click="next()">{{result?.passed?'Siguiente':'Omitir por ahora'}}<ArrowRight :size="18"/></button></footer>
+</div>
+</template>

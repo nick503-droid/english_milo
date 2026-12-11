@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "th-air-0",
+    "voice": "am_michael",
+    "words": [
+      "thin",
+      "tin"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-air-1",
+    "voice": "af_bella",
+    "words": [
+      "thank",
+      "tank"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.75
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-air-2",
+    "voice": "af_nicole",
+    "words": [
+      "thick",
+      "sick"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-air-3",
+    "voice": "am_michael",
+    "words": [
+      "math",
+      "mass"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-voice-0",
+    "voice": "af_heart",
+    "words": [
+      "then",
+      "den"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-voice-1",
+    "voice": "af_heart",
+    "words": [
+      "those",
+      "doze"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-voice-2",
+    "voice": "af_heart",
+    "words": [
+      "they",
+      "day"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "th-voice-3",
+    "voice": "am_michael",
+    "words": [
+      "breathe",
+      "breath"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-i-0",
+    "voice": "af_nicole",
+    "words": [
+      "ship",
+      "sheep"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-i-1",
+    "voice": "af_bella",
+    "words": [
+      "sit",
+      "seat"
+    ],
+    "dictionaryPhoneFit": [
+      0.33333333333333337,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-i-2",
+    "voice": "af_heart",
+    "words": [
+      "lip",
+      "leap"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-i-3",
+    "voice": "af_heart",
+    "words": [
+      "fill",
+      "feel"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-ee-0",
+    "voice": "af_nicole",
+    "words": [
+      "sheep",
+      "ship"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-ee-1",
+    "voice": "af_bella",
+    "words": [
+      "seat",
+      "sit"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-ee-2",
+    "voice": "af_heart",
+    "words": [
+      "feel",
+      "fill"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-ee-3",
+    "voice": "af_bella",
+    "words": [
+      "sleep",
+      "slip"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "open-a-0",
+    "voice": "af_nicole",
+    "words": [
+      "cat",
+      "cut"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "open-a-1",
+    "voice": "af_nicole",
+    "words": [
+      "bag",
+      "beg"
+    ],
+    "dictionaryPhoneFit": [
+      0,
+      0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "open-a-2",
+    "voice": "af_bella",
+    "words": [
+      "hat",
+      "hut"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "open-a-3",
+    "voice": "am_michael",
+    "words": [
+      "man",
+      "men"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "central-u-0",
+    "voice": "af_nicole",
+    "words": [
+      "cut",
+      "cat"
+    ],
+    "dictionaryPhoneFit": [
+      0.33333333333333337,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "central-u-1",
+    "voice": "af_bella",
+    "words": [
+      "cup",
+      "cap"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "central-u-2",
+    "voice": "af_bella",
+    "words": [
+      "luck",
+      "lock"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "central-u-3",
+    "voice": "af_heart",
+    "words": [
+      "sung",
+      "song"
+    ],
+    "dictionaryPhoneFit": [
+      0.33333333333333337,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "schwa-0",
+    "voice": "af_heart",
+    "words": [
+      "about",
+      "away"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "schwa-1",
+    "voice": "af_heart",
+    "words": [
+      "alone",
+      "along"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.75
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "schwa-2",
+    "voice": "af_bella",
+    "words": [
+      "sofa",
+      "soda"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "schwa-3",
+    "voice": "af_heart",
+    "words": [
+      "around",
+      "arrive"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-oo-0",
+    "voice": "af_nicole",
+    "words": [
+      "pull",
+      "pool"
+    ],
+    "dictionaryPhoneFit": [
+      0.33333333333333337,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-oo-1",
+    "voice": "af_heart",
+    "words": [
+      "foot",
+      "food"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-oo-2",
+    "voice": "af_nicole",
+    "words": [
+      "look",
+      "Luke"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-oo-3",
+    "voice": "af_nicole",
+    "words": [
+      "full",
+      "fool"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-oo-0",
+    "voice": "af_nicole",
+    "words": [
+      "pool",
+      "pull"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-oo-1",
+    "voice": "af_nicole",
+    "words": [
+      "fool",
+      "full"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-oo-2",
+    "voice": "af_heart",
+    "words": [
+      "food",
+      "foot"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "long-oo-3",
+    "voice": "af_nicole",
+    "words": [
+      "boot",
+      "book"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-e-0",
+    "voice": "am_michael",
+    "words": [
+      "pen",
+      "pin"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-e-1",
+    "voice": "af_heart",
+    "words": [
+      "bed",
+      "bad"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-e-2",
+    "voice": "af_heart",
+    "words": [
+      "ten",
+      "tin"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "short-e-3",
+    "voice": "am_michael",
+    "words": [
+      "met",
+      "mat"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "english-r-0",
+    "voice": "af_heart",
+    "words": [
+      "right",
+      "light"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "english-r-1",
+    "voice": "af_heart",
+    "words": [
+      "road",
+      "load"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "english-r-2",
+    "voice": "am_michael",
+    "words": [
+      "rock",
+      "lock"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "english-r-3",
+    "voice": "af_heart",
+    "words": [
+      "rice",
+      "lice"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.75
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "v-voice-0",
+    "voice": "af_bella",
+    "words": [
+      "van",
+      "fan"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "v-voice-1",
+    "voice": "af_heart",
+    "words": [
+      "vest",
+      "best"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "v-voice-2",
+    "voice": "af_heart",
+    "words": [
+      "very",
+      "berry"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "v-voice-3",
+    "voice": "am_michael",
+    "words": [
+      "leave",
+      "leaf"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "f-air-0",
+    "voice": "af_bella",
+    "words": [
+      "fan",
+      "van"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "f-air-1",
+    "voice": "af_heart",
+    "words": [
+      "fine",
+      "vine"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "f-air-2",
+    "voice": "am_michael",
+    "words": [
+      "safe",
+      "save"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "f-air-3",
+    "voice": "af_bella",
+    "words": [
+      "feel",
+      "peel"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "sh-0",
+    "voice": "af_nicole",
+    "words": [
+      "ship",
+      "chip"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "sh-1",
+    "voice": "af_nicole",
+    "words": [
+      "shop",
+      "chop"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "sh-2",
+    "voice": "af_heart",
+    "words": [
+      "share",
+      "chair"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "sh-3",
+    "voice": "af_heart",
+    "words": [
+      "wash",
+      "watch"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ch-0",
+    "voice": "af_nicole",
+    "words": [
+      "cheap",
+      "sheep"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ch-1",
+    "voice": "af_nicole",
+    "words": [
+      "chip",
+      "ship"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ch-2",
+    "voice": "af_heart",
+    "words": [
+      "chair",
+      "share"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ch-3",
+    "voice": "af_heart",
+    "words": [
+      "watch",
+      "wash"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "j-voice-0",
+    "voice": "af_bella",
+    "words": [
+      "jeep",
+      "cheap"
+    ],
+    "dictionaryPhoneFit": [
+      0.33333333333333337,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "j-voice-1",
+    "voice": "af_heart",
+    "words": [
+      "joke",
+      "choke"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "j-voice-2",
+    "voice": "af_nicole",
+    "words": [
+      "jeep",
+      "sheep"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "j-voice-3",
+    "voice": "af_heart",
+    "words": [
+      "page",
+      "pace"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ng-0",
+    "voice": "af_heart",
+    "words": [
+      "thin",
+      "thing"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ng-1",
+    "voice": "af_bella",
+    "words": [
+      "sing",
+      "sin"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ng-2",
+    "voice": "af_heart",
+    "words": [
+      "wing",
+      "win"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "ng-3",
+    "voice": "am_michael",
+    "words": [
+      "rang",
+      "ran"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "h-air-0",
+    "voice": "af_bella",
+    "words": [
+      "hat",
+      "at"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.5
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "h-air-1",
+    "voice": "af_bella",
+    "words": [
+      "heat",
+      "eat"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "h-air-2",
+    "voice": "af_bella",
+    "words": [
+      "hill",
+      "ill"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.5
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "h-air-3",
+    "voice": "af_nicole",
+    "words": [
+      "hair",
+      "air"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "w-glide-0",
+    "voice": "af_heart",
+    "words": [
+      "wet",
+      "vet"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "w-glide-1",
+    "voice": "am_michael",
+    "words": [
+      "wail",
+      "veil"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "w-glide-2",
+    "voice": "af_heart",
+    "words": [
+      "west",
+      "vest"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "w-glide-3",
+    "voice": "af_heart",
+    "words": [
+      "worse",
+      "verse"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "s-air-0",
+    "voice": "am_michael",
+    "words": [
+      "sip",
+      "zip"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "s-air-1",
+    "voice": "am_michael",
+    "words": [
+      "bus",
+      "buzz"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "s-air-2",
+    "voice": "af_heart",
+    "words": [
+      "price",
+      "prize"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "s-air-3",
+    "voice": "am_michael",
+    "words": [
+      "sue",
+      "zoo"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "z-voice-0",
+    "voice": "am_michael",
+    "words": [
+      "zip",
+      "sip"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "z-voice-1",
+    "voice": "am_michael",
+    "words": [
+      "buzz",
+      "bus"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "z-voice-2",
+    "voice": "af_heart",
+    "words": [
+      "prize",
+      "price"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "z-voice-3",
+    "voice": "af_bella",
+    "words": [
+      "zeal",
+      "seal"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "m-nasal-0",
+    "voice": "af_heart",
+    "words": [
+      "mouse",
+      "house"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "m-nasal-1",
+    "voice": "am_michael",
+    "words": [
+      "map",
+      "nap"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "m-nasal-2",
+    "voice": "am_michael",
+    "words": [
+      "sum",
+      "sun"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "m-nasal-3",
+    "voice": "am_michael",
+    "words": [
+      "met",
+      "net"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "b-voice-0",
+    "voice": "af_heart",
+    "words": [
+      "berry",
+      "very"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "b-voice-1",
+    "voice": "am_michael",
+    "words": [
+      "bat",
+      "pat"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "b-voice-2",
+    "voice": "am_michael",
+    "words": [
+      "boat",
+      "vote"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "b-voice-3",
+    "voice": "am_michael",
+    "words": [
+      "bee",
+      "pea"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "p-pop-0",
+    "voice": "am_michael",
+    "words": [
+      "pea",
+      "bee"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "p-pop-1",
+    "voice": "am_michael",
+    "words": [
+      "pat",
+      "bat"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "p-pop-2",
+    "voice": "af_nicole",
+    "words": [
+      "park",
+      "bark"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "p-pop-3",
+    "voice": "am_michael",
+    "words": [
+      "pig",
+      "big"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "er-vowel-0",
+    "voice": "af_heart",
+    "words": [
+      "bird",
+      "bed"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "er-vowel-1",
+    "voice": "af_heart",
+    "words": [
+      "heard",
+      "head"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "er-vowel-2",
+    "voice": "af_heart",
+    "words": [
+      "work",
+      "walk"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  },
+  {
+    "id": "er-vowel-3",
+    "voice": "af_nicole",
+    "words": [
+      "turn",
+      "ton"
+    ],
+    "dictionaryPhoneFit": [
+      0.75,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": null,
+    "wordOnly": true
+  }
+]

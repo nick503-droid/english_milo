@@ -1,0 +1,22 @@
+{
+  "version": "0.8.0",
+  "device": "Lumo_QA_API35",
+  "updatedWithoutClearingData": true,
+  "profileAndGrammarPreserved": true,
+  "bundledPlayback": {
+    "src": "/audio/these.wav",
+    "error": null
+  },
+  "wordOnlyListeningAsset": "https://localhost/audio/contrast-th-voice-0-0-word-v2.wav",
+  "wordsPerWorkshop": 12,
+  "hardwareBackHierarchy": true,
+  "quizCheckpointPreserved": true,
+  "voiceScore": "100%",
+  "distinctBridgeExamples": [
+    "weather",
+    "together"
+  ],
+  "sameWorkshopLinkReturnsToGuide": true,
+  "physicalPhoneTested": false,
+  "humanSpeechTested": false
+}

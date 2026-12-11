@@ -1,0 +1,9 @@
+Milo English Club 0.6 pronunciation engine
+Acoustic model: speech31/wav2vec2-large-english-TIMIT-phoneme_v3 (Apache-2.0).
+Revision: 863ed9daecf6934033db56ad4b678cbc0844c15f
+Modified: ONNX export, 4-bit symmetric MatMul quantization, block size 32.
+ONNX Runtime Web 1.23.2, Copyright Microsoft Corporation (MIT).
+Expected phone targets derived from CMU Pronouncing Dictionary (CMU BSD-style license), with eSpeak build-only fallback.
+Sources, hashes and transformations: phoneme-model.json
+License texts: /legal/wav2vec2-LICENSE.txt, /legal/onnxruntime-LICENSE.txt, /legal/cmudict-LICENSE.txt
+No learner audio is transmitted to model publishers or an external API.

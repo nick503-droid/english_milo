@@ -1,0 +1,38 @@
+NO_MICROPHONE_DURING_PRELOAD
+PENDING_PERMISSION_CANCELLED_AND_TRACKS_RELEASED
+MICROPHONE_RESULT YOU DID IT!
+
+mother
+
+100%
+esta práctica
+¡100 %! Lo lograste.
+
+Amazing! Todos los sonidos alcanzaron el objetivo de esta práctica. Disfruta tu pequeña victoria.
+
+COINCIDENCIA FONÉTICA ESTIMADA
+
+Tu mejor práctica:
+100 %
+
+Escucha tus sonidos
+Elige uno para practicarlo
+/m/
+M nasal
+100 %
+/ʌ/
+Vocal central
+100 %
+/ð/
+TH con voz
+100 %
+/ə/
+Schwa
+100 %
+/ɹ/
+R sin golpear
+100 %
+Entender este resultado
+PLAYBACK 1
+MICROPHONE_CLEANUP 0
+PERMISSION_DENIAL_RECOVERS

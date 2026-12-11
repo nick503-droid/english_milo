@@ -1,0 +1,27 @@
+[
+  {
+    "word": "mother",
+    "accepted": true,
+    "text": "¡La palabra se entendió!\n\nEl motor reconoció: «mother»."
+  },
+  {
+    "word": "father",
+    "accepted": true,
+    "text": "¡La palabra se entendió!\n\nEl motor reconoció: «father»."
+  },
+  {
+    "word": "sister",
+    "accepted": true,
+    "text": "¡La palabra se entendió!\n\nEl motor reconoció: «sister»."
+  },
+  {
+    "word": "brother",
+    "accepted": true,
+    "text": "¡La palabra se entendió!\n\nEl motor reconoció: «brother»."
+  },
+  {
+    "word": "friend",
+    "accepted": true,
+    "text": "¡La palabra se entendió!\n\nEl motor reconoció: «friend»."
+  }
+]

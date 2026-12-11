@@ -1,0 +1,14 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {existsSync} from 'node:fs'
+import {streak,bestStreak,shiftDay,understood,assessPlacement,award,state} from '../src/lib/learning.ts'
+import {allWords,audioId,placementQuestions,topics,levels} from '../src/lib/content.ts'
+import {makeWordSearch,linePath} from '../src/lib/wordsearch.ts'
+test('streak preserves today, expires after missed days, handles duplicates',()=>{assert.equal(streak(['2026-11-10','2026-11-11','2026-11-11'],'2026-11-12'),2);assert.equal(streak(['2026-11-10'],'2026-11-12'),0);assert.equal(streak(['2026-11-11','2026-11-12'],'2026-11-12'),2);assert.equal(bestStreak(['2026-11-05','2026-11-07','2026-11-08','2026-11-09','2026-11-09']),3)})
+test('calendar shifts across year and leap day',()=>{assert.equal(shiftDay('2026-01-01',-1),'2025-12-31');assert.equal(shiftDay('2024-02-28',1),'2024-02-29');assert.equal(shiftDay('2024-02-29',1),'2024-03-01')})
+test('speech matching requires complete words and rejects extra words',()=>{assert.ok(understood('Mother','mother.'));assert.ok(!understood('mother','my mother'));assert.ok(!understood('apple',''));assert.ok(!understood('rice','right'))})
+test('placement requires evidence at prerequisite levels',()=>{assert.equal(assessPlacement(placementQuestions,placementQuestions.map(q=>q.answer)).level,'advanced');assert.equal(assessPlacement(placementQuestions,placementQuestions.map(()=>null)).level,'beginner');assert.equal(assessPlacement(placementQuestions,placementQuestions.map(q=>q.level==='advanced'?q.answer:null)).level,'beginner');assert.equal(assessPlacement(placementQuestions,placementQuestions.map(q=>q.level!=='advanced'?q.answer:null)).level,'intermediate')})
+test('activity awards are idempotent for same activity on same day',()=>{state.activities=[];assert.equal(award('test:word','word',10),true);assert.equal(award('test:word','word',10),false);assert.equal(state.activities.reduce((n,a)=>n+a.xp,0),10)})
+test('all 324 words, examples and sentence activities have local audio',()=>{assert.equal(allWords.length,324);assert.equal(new Set(allWords.map(w=>w.id)).size,324);for(const text of [...allWords.flatMap(w=>[w.en,w.example]),...topics.flatMap(t=>levels.map(l=>t.sentences[l.id].en)),...placementQuestions.flatMap(q=>q.audio?[q.audio]:[])])assert.ok(existsSync(`public/audio/${audioId(text)}.wav`),text)})
+test('word searches place every answer with matching contiguous letters',()=>{for(let n=0;n<40;n++){const result=makeWordSearch(['mother','father','sister','brother','friend']);assert.equal(result.grid.length,100);assert.ok(result.words.length>=4);for(const w of result.words){assert.equal(w.path.map(i=>result.grid[i]).join(''),w.word);assert.deepEqual(linePath(w.path[0]!,w.path.at(-1)!,10),w.path)}}})
+test('nonlinear word search selections are rejected',()=>{assert.deepEqual(linePath(0,23,10),[]);assert.deepEqual(linePath(0,22,10),[0,11,22]);assert.deepEqual(linePath(22,0,10),[22,11,0])})

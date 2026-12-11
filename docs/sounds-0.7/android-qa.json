@@ -1,0 +1,20 @@
+{
+  "version": "0.7.0",
+  "device": "Lumo_QA_API35",
+  "updatedWithoutClearingData": true,
+  "profileAndGrammarPreserved": true,
+  "bundledPlayback": {
+    "src": "/audio/these.wav",
+    "error": null
+  },
+  "hardwareBackHierarchy": true,
+  "quizCheckpointPreserved": true,
+  "voiceScore": "100%",
+  "distinctBridgeExamples": [
+    "weather",
+    "together"
+  ],
+  "sameWorkshopLinkReturnsToGuide": true,
+  "physicalPhoneTested": false,
+  "humanSpeechTested": false
+}

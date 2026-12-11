@@ -1,0 +1,128 @@
+/* Final typographic and touch refinements across the English Club layouts. */
+.topic-editorial-scene { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
+.topic-picture:has(.topic-editorial-scene)::before { display: none; }
+.topic-visual:has(.topic-editorial-scene) .topic-visual-spark { display: none; }
+h1, h2, h3, h4 { font-weight: 700; }
+.brand { font-size: 35px; font-weight: 700; letter-spacing: -2px; }
+.study-hero-copy h2 { font-size: clamp(48px, 5.6vw, 86px); font-weight: 700; }
+.hero-copy h2 { font-weight: 700; }
+.study-area-card h3 { font-weight: 700; }
+.study-notebook-banner > .study-area-icon { flex: 0 0 43px; }
+.study-notebook-banner > div:not(.study-area-icon) { flex: 1; min-width: 0; }
+.study-hero-copy p, .study-area-card > p, .study-area-detail,
+.study-next-review > p, .study-notebook-banner p, .topic-card p,
+.family-copy p, .game-card-copy p { font-size: 13px; }
+.study-area-card > .text-link, .study-tip-card > .text-link,
+.topic-bottom > span:first-child, .game-card-copy .text-link { font-size: 12px; }
+.eyebrow, .hero-tag, .area-english, .area-minutes, .area-status,
+.study-controls > label, .study-controls-label > span, .topic-english,
+.study-completion, .study-card-heading .eyebrow { font-size: 10px; }
+.study-area-card { min-height: 295px; }
+.hero-tag { letter-spacing: 1px; }
+.study-section-heading h2 { font-size: clamp(28px, 2.7vw, 42px); }
+.topic-card h3, .family-copy h2, .game-card-copy h2 { overflow-wrap: anywhere; }
+.topic-card-copy, .family-copy, .game-card-copy { min-width: 0; }
+.sidebar-companion b { font-weight: 700; }
+.btn { font-size: 12px; }
+.study-notebook-banner .btn { font-size: 12px; }
+.study-page-heading > .btn.primary { background: var(--club-blue); border-color: var(--club-blue); color: white; }
+.progress-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.progress-columns > .panel { min-width: 0; }
+.vocab-preview b { color: #29402d; }
+.vocab-preview small, .detail-level, .detail-heading p,
+.word-translation, .word-example, .voice-note, .goal-panel p,
+.stat-card p, .speaking-topics span, .field-label,
+.notebook-example, .notebook-item-actions > span, .notebook-audio-note,
+.tip-card > p, .source-grid p, .source-grid small { color: #596452; }
+.modal-heading h2 { color: var(--club-ink); }
+.modal-heading .icon-btn { color: var(--club-ink); }
+.modal-heading { background: #f1efdf; border-bottom-color: #d8d9ce; }
+.modal { border-color: #d8d9ce; }
+.vocab-preview > button { color: #465b39; }
+.vocab-preview small { font-size: 13px; }
+.discovery-card .text-link { font-size: 12px; }
+.field-label { font-size: 12px; }
+.field-label > span { color: #68765b; }
+.empty-state h3 { color: var(--club-ink); font-weight: 700; }
+.empty-state p, .fine-print, .notebook-form > .fine-print { color: #626a60; }
+.empty-state > .btn { color: var(--club-blue); border-color: #aeb9e5; font-size: 12px; }
+.segmented { background: #ebede8; border-color: #d8d9ce; }
+.segmented > button { color: #596452; }
+.segmented > button.selected { background: var(--club-blue); color: white; border-color: var(--club-blue); box-shadow: none; }
+.lesson-subhead { color: #626a60; }
+.scene-reading { background: #f5f0ca; border-color: #ded69d; }
+.scene-reading > p:first-of-type { color: #473e26; }
+.scene-reading-head .eyebrow, .example-box .eyebrow { color: #71653c; font-size: 10px; }
+.scene-reading-head .btn, .scene-reading > .text-link { color: #4e452c; border-color: #baaf7e; }
+.answer-options > button { border-color: #d8d9ce; color: #394434; box-shadow: 0 2px 0 #d8d9ce; }
+.answer-options > button > span:first-child { color: #5d6657; border-color: #d8d9ce; }
+.answer-options > button.chosen, .matching-grid button.chosen { background: #e9edff; color: #1936bb; border-color: #2848e9; }
+.answer-options > button.matched, .matching-grid button.matched { background: #d8edcc; color: #294d2a; border-color: #77996b; }
+.answer-options > button.wrong, .matching-grid button.wrong { background: #ffe2d8; color: #873d2b; border-color: #cf7f65; }
+.field-label input, .field-label select, .field-label textarea { border-color: #cfd3c7; color: var(--club-ink); }
+input::placeholder, textarea::placeholder { color: #78806f; opacity: 1; }
+.scene-meta > span:last-child { color: #626a60; }
+
+@media (min-width: 721px) and (max-width: 1230px) {
+  .brand { font-size: 31px; }
+  .study-hero-copy h2 { font-size: clamp(43px, 5.3vw, 66px); }
+  .hero-copy h2 { font-size: 39px; }
+  .hero-copy h2 > span { font-size: 31px; }
+  .study-area-card h3 { font-size: 22px; }
+  .study-area-card { padding: 21px 15px; }
+  .study-notebook-banner { flex-wrap: wrap; }
+  .study-notebook-banner > .btn { margin-left: 60px; }
+}
+
+@media (max-width: 720px) {
+  .progress-columns { grid-template-columns: minmax(0, 1fr); }
+  .discovery-card { grid-template-columns: 38px minmax(0, 1fr); }
+  .discovery-card .text-link { grid-column: 2; grid-row: auto; margin-top: 10px; font-size: 12px; }
+  .discovery-card h3 { font-size: 23px; }
+  .discovery-card .eyebrow { font-size: 9px; }
+  .study-hero-copy h2 { font-size: clamp(34px, 10.8vw, 70px); font-weight: 700; white-space: normal; }
+  .hero-copy h2 { font-size: clamp(36px, 10.7vw, 65px); white-space: normal; }
+  .hero-copy h2 > span { font-size: .8em; white-space: normal; }
+  .study-page-heading h1 { font-size: clamp(26px, 7.6vw, 40px); overflow-wrap: anywhere; }
+  .study-section-heading h2 { font-size: 31px; }
+  .study-area-card h3 { font-size: 20px; font-weight: 700; }
+  .study-area-card { min-height: 325px; }
+  .study-area-top { flex-wrap: wrap; }
+  .study-area-card > p, .study-area-detail { font-size: 12px; line-height: 1.65; }
+  .study-area-card > .text-link { font-size: 12px; flex-wrap: wrap; line-height: 1.5; }
+  .study-controls-label > b { font-weight: 700; font-size: 21px; }
+  .study-card-heading h3 { font-size: 24px; }
+  .study-notebook-banner { display: grid; grid-template-columns: 38px minmax(0, 1fr); align-items: start; }
+  .study-notebook-banner > .study-area-icon { width: 37px; }
+  .study-notebook-banner > .btn { grid-column: 1 / -1; margin-left: 0; width: 100%; justify-content: space-between; }
+  .study-notebook-banner h3 { font-size: 24px; }
+  .study-notebook-banner p { font-size: 13px; }
+  .study-tip-card h3 { font-size: 30px; }
+  .study-tip-card p { font-size: 13px; }
+  .topic-card h3 { font-size: 21px; }
+  .topic-card p { font-size: 12px; }
+  .topic-english { line-height: 1.5; letter-spacing: .4px; }
+  .game-card-copy h2 { font-size: 23px; }
+  .game-card-copy p, .family-copy p { font-size: 12px; line-height: 1.7; }
+  .family-copy .btn { font-size: 12px; }
+  .study-controls select { font-size: 13px; min-height: 44px; }
+  .btn { min-height: 44px; font-size: 12px; }
+  .header-club { font-size: 8px; }
+}
+
+@media (max-width: 370px) {
+  .study-area-grid { grid-template-columns: 1fr; }
+  .study-area-card { min-height: 250px; padding: 22px; }
+  .study-area-card h3 { font-size: 27px; }
+  .study-area-top { margin-bottom: 20px; }
+  .study-area-card > p, .study-area-detail { font-size: 13px; }
+  .study-area-detail { min-height: 42px; }
+  .area-big-number { right: 15px; font-size: 110px; }
+  .study-hero-copy h2 { font-size: 34px; }
+  .study-section-heading h2 { font-size: 29px; }
+  .topic-grid, .games-grid, .family-grid { grid-template-columns: 1fr; }
+  .topic-picture, .game-card-art { height: 170px; }
+  .topic-card p, .game-card-copy p, .family-copy p { min-height: 0; }
+  .topic-card h3 { font-size: 26px; }
+  .family-copy h2 { font-size: 34px; }
+}

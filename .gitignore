@@ -1,0 +1,27 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+*.log
+tmp/
+
+# Installers are generated from the source and kept locally.
+*.apk
+*.aab
+
+# Local credentials and signing material.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+Thumbs.db
+.DS_Store

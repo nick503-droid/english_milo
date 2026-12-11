@@ -1,0 +1,10 @@
+<script setup lang="ts">
+import { onMounted,onBeforeUnmount,ref,useId } from 'vue'
+import { X } from 'lucide-vue-next'
+import {storageStatus} from '../lib/learning'
+const props=withDefaults(defineProps<{title:string;wide?:boolean;closable?:boolean}>(),{closable:true});const emit=defineEmits<{close:[]}>();const panel=ref<HTMLElement>();const id=useId();let previous:HTMLElement|null=null
+function keys(e:KeyboardEvent){if(e.key==='Escape'&&props.closable){e.preventDefault();emit('close')}if(e.key==='Tab'){const focusables=[...panel.value?.querySelectorAll<HTMLElement>('button:not(:disabled),a[href],input,select,textarea,[tabindex="0"]')||[]].filter(el=>el.getClientRects().length&&el.tabIndex>=0);if(!focusables.length){e.preventDefault();panel.value?.focus();return}const first=focusables[0]!,last=focusables[focusables.length-1]!;if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus()}}}
+onMounted(()=>{previous=document.activeElement as HTMLElement;document.body.style.overflow='hidden';const app=document.querySelector<HTMLElement>('#app');if(app)app.inert=true;panel.value?.focus();document.addEventListener('keydown',keys)})
+onBeforeUnmount(()=>{if(document.querySelectorAll('.modal-backdrop').length<=1){document.body.style.overflow='';const app=document.querySelector<HTMLElement>('#app');if(app)app.inert=false}document.removeEventListener('keydown',keys);if(previous?.isConnected)previous.focus()})
+</script>
+<template><Teleport to="body"><div class="modal-backdrop"><section ref="panel" class="modal" :class="{'modal-wide':wide}" role="dialog" aria-modal="true" :aria-labelledby="id" tabindex="-1"><header class="modal-heading"><h2 :id="id">{{title}}</h2><button v-if="closable" class="icon-btn" aria-label="Cerrar" @click="emit('close')"><X :size="21"/></button></header><p v-if="storageStatus.error" class="error-note modal-storage-error" role="alert">{{storageStatus.error}}</p><slot/></section></div></Teleport></template>

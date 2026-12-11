@@ -1,0 +1,45 @@
+/* A listening invitation: two small word tickets let curiosity start before navigation. */
+.sound-invitation.sound-entry-banner{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,1fr);gap:36px;padding:34px;border-color:#aab6ec;background:#e9edff;position:relative;overflow:hidden}
+.sound-invitation-label{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;color:#2848e9;margin-bottom:17px}
+.sound-invitation-copy h2{font-size:clamp(25px,2.4vw,35px);line-height:1.18;margin:0 0 15px;max-width:540px}
+.sound-invitation-copy>p{max-width:470px;font-size:13px;line-height:1.8;margin-bottom:23px;color:#354943}
+.sound-invitation-copy .btn{background:#2848e9;border-color:#2848e9;color:white;box-shadow:3px 4px 0 #a9b7f4;min-height:46px}
+.sound-invitation-copy .btn:hover{background:#1735c9}
+.sound-invitation-demo>p:first-child{font-size:12px;text-align:center;color:#334d67;font-weight:600;margin-bottom:13px}
+.sound-invitation-tickets{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;max-width:390px;margin:auto}
+.sound-invitation-tickets>button{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;min-width:0;min-height:175px;border:1px solid #adbcde;border-radius:10px;background:#fffef7;text-align:left;box-shadow:0 5px 0 #bbc7ef;transform:rotate(-3deg);transition:transform .15s ease,box-shadow .15s ease}
+.sound-invitation-tickets>button:nth-child(2){background:#fff78a;transform:rotate(3deg);border-color:#d4c95e;box-shadow:0 5px 0 #d8ce77}
+.sound-invitation-tickets>button:hover,.sound-invitation-tickets>button.chosen{transform:translateY(-4px) rotate(0deg);box-shadow:0 7px 0 #8fa6e8}
+.sound-ticket-icon{font-size:31px;line-height:1.2}
+.sound-invitation-tickets .sound-mark{font-family:'Space Grotesk',sans-serif;font-size:37px;line-height:1.1;overflow-wrap:anywhere}
+.sound-invitation-tickets .sound-mark mark{background:transparent;color:#2848e9;border-color:#2848e9}
+.sound-ticket-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding-top:12px;border-top:1px dashed #afb9c8;color:#2848e9}
+.sound-ticket-bottom small{font-size:12px;color:#354943}
+.sound-invitation-demo>.sound-invitation-prompt{font-size:10px;text-align:center;color:#405770;margin:20px auto 0;max-width:340px;min-height:18px}
+.sound-section-title{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.sound-section-title>span{font-size:11px;line-height:1.6;padding:7px 12px;border:1px solid #bfcaac;background:#f3f5e8;border-radius:8px;flex:none}
+.sound-word-section{margin-bottom:38px}
+.sound-word-grid{gap:13px}
+.sound-word-grid article{padding:20px}
+.sound-word-grid article>.sound-mark{font-size:29px}
+.sound-word-grid article>p{margin-bottom:15px}
+.sound-pair-picker{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 6px}
+.sound-pair-picker button{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 15px;min-height:44px;background:#f8f5ff;border:1px solid #b4a8cf;border-radius:9px;color:#334c39;font-family:'Space Grotesk',sans-serif;font-size:14px}
+.sound-pair-picker button[aria-pressed=true]{background:#2848e9;border-color:#2848e9;color:#fff}
+.sound-pair-picker button>span:nth-child(2){opacity:.6}
+.sound-listen-workshop>.sound-contrast{margin:0 0 26px}
+.sound-listen-workshop .sound-contrast>p{font-size:13px;line-height:1.8;color:#4d5848}
+.sound-listen-workshop .sound-contrast .sound-color-key{font-size:11px;margin:12px 0 0}
+.sound-listen-workshop .sound-pair-hint{padding:15px 17px;background:#fffdf7;border:1px solid #ccc2dd;border-radius:10px}
+.sound-listen-progress{height:5px;background:#dfe6d4;border-radius:4px;margin:0 0 23px;overflow:hidden}
+.sound-listen-progress i{display:block;height:100%;background:#2848e9;border-radius:4px}
+.sound-listening .sound-answer-options button:disabled{opacity:1}
+.sound-listening .sound-answer-options button:disabled:not(.right):not(.selected){color:#52634b;background:#f5f5ed}
+.sound-reading header .sound-reading-count{display:block;font-size:11px;color:#2848e9;margin-top:12px}
+.sound-studio .sound-phrase-section{margin-top:30px}
+.sound-studio .sound-practice-intro>p+p{margin-top:8px;font-size:12px}
+.sound-invitation :focus-visible{outline:3px solid #2848e9;outline-offset:4px}
+@media(max-width:1000px){.sound-invitation.sound-entry-banner{gap:24px;padding:27px;grid-template-columns:minmax(0,1.1fr) minmax(230px,1fr)}.sound-invitation-tickets>button{padding:16px;min-height:161px}.sound-invitation-tickets .sound-mark{font-size:32px}.sound-invitation-copy h2{font-size:28px}.sound-section-title{align-items:flex-start;flex-direction:column;gap:11px}}
+@media(max-width:700px){.sound-invitation.sound-entry-banner{grid-template-columns:1fr;gap:26px;padding:26px 22px}.sound-invitation-copy h2{font-size:30px}.sound-invitation-copy>p{margin-bottom:20px}.sound-invitation-tickets{max-width:350px;padding:0 4px}.sound-invitation-tickets>button{min-height:163px;padding:19px}.sound-invitation-demo>.sound-invitation-prompt{margin-top:18px}.sound-pair-picker button{font-size:13px;gap:6px;padding:10px 12px}.sound-word-grid article{padding:19px}.sound-word-grid article>.sound-mark{font-size:28px}.sound-section-title>span{font-size:10px}.sound-listen-workshop .sound-contrast .sound-color-key{font-size:10px}}
+@media(max-width:370px){.sound-invitation.sound-entry-banner{padding:24px 18px}.sound-invitation-copy h2{font-size:26px}.sound-invitation-tickets{gap:12px}.sound-invitation-tickets>button{padding:14px;min-height:150px}.sound-invitation-tickets .sound-mark{font-size:29px}.sound-ticket-icon{font-size:28px}.sound-invitation-demo>.sound-invitation-prompt{font-size:9px}.sound-pair-picker{display:grid;grid-template-columns:1fr 1fr}.sound-pair-picker button{font-size:12px;padding:11px 7px}.sound-section-title h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.sound-invitation-tickets>button{transition:none}}

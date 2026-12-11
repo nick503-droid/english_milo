@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "irregular-be",
+    "base": "be",
+    "past": "was / were",
+    "participle": "been",
+    "meaning": "ser / estar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-have",
+    "base": "have",
+    "past": "had",
+    "participle": "had",
+    "meaning": "tener / haber",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-do",
+    "base": "do",
+    "past": "did",
+    "participle": "done",
+    "meaning": "hacer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-say",
+    "base": "say",
+    "past": "said",
+    "participle": "said",
+    "meaning": "decir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-go",
+    "base": "go",
+    "past": "went",
+    "participle": "gone",
+    "meaning": "ir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-get",
+    "base": "get",
+    "past": "got",
+    "participle": "got / gotten",
+    "meaning": "obtener / conseguir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-make",
+    "base": "make",
+    "past": "made",
+    "participle": "made",
+    "meaning": "hacer / fabricar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-know",
+    "base": "know",
+    "past": "knew",
+    "participle": "known",
+    "meaning": "saber / conocer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-think",
+    "base": "think",
+    "past": "thought",
+    "participle": "thought",
+    "meaning": "pensar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-take",
+    "base": "take",
+    "past": "took",
+    "participle": "taken",
+    "meaning": "tomar / llevar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-see",
+    "base": "see",
+    "past": "saw",
+    "participle": "seen",
+    "meaning": "ver",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-come",
+    "base": "come",
+    "past": "came",
+    "participle": "come",
+    "meaning": "venir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-find",
+    "base": "find",
+    "past": "found",
+    "participle": "found",
+    "meaning": "encontrar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-give",
+    "base": "give",
+    "past": "gave",
+    "participle": "given",
+    "meaning": "dar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-tell",
+    "base": "tell",
+    "past": "told",
+    "participle": "told",
+    "meaning": "decir / contar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-write",
+    "base": "write",
+    "past": "wrote",
+    "participle": "written",
+    "meaning": "escribir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-become",
+    "base": "become",
+    "past": "became",
+    "participle": "become",
+    "meaning": "convertirse / llegar a ser",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-mean",
+    "base": "mean",
+    "past": "meant",
+    "participle": "meant",
+    "meaning": "significar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-keep",
+    "base": "keep",
+    "past": "kept",
+    "participle": "kept",
+    "meaning": "mantener / guardar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-let",
+    "base": "let",
+    "past": "let",
+    "participle": "let",
+    "meaning": "dejar / permitir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-begin",
+    "base": "begin",
+    "past": "began",
+    "participle": "begun",
+    "meaning": "comenzar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-feel",
+    "base": "feel",
+    "past": "felt",
+    "participle": "felt",
+    "meaning": "sentir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-leave",
+    "base": "leave",
+    "past": "left",
+    "participle": "left",
+    "meaning": "dejar / salir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-put",
+    "base": "put",
+    "past": "put",
+    "participle": "put",
+    "meaning": "poner",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hold",
+    "base": "hold",
+    "past": "held",
+    "participle": "held",
+    "meaning": "sostener",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hear",
+    "base": "hear",
+    "past": "heard",
+    "participle": "heard",
+    "meaning": "oír / escuchar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bring",
+    "base": "bring",
+    "past": "brought",
+    "participle": "brought",
+    "meaning": "traer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sit",
+    "base": "sit",
+    "past": "sat",
+    "participle": "sat",
+    "meaning": "sentarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-stand",
+    "base": "stand",
+    "past": "stood",
+    "participle": "stood",
+    "meaning": "estar de pie",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-lose",
+    "base": "lose",
+    "past": "lost",
+    "participle": "lost",
+    "meaning": "perder",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-pay",
+    "base": "pay",
+    "past": "paid",
+    "participle": "paid",
+    "meaning": "pagar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-meet",
+    "base": "meet",
+    "past": "met",
+    "participle": "met",
+    "meaning": "conocer / reunirse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-buy",
+    "base": "buy",
+    "past": "bought",
+    "participle": "bought",
+    "meaning": "comprar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-send",
+    "base": "send",
+    "past": "sent",
+    "participle": "sent",
+    "meaning": "enviar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-read",
+    "base": "read",
+    "past": "read",
+    "participle": "read",
+    "meaning": "leer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-build",
+    "base": "build",
+    "past": "built",
+    "participle": "built",
+    "meaning": "construir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-fall",
+    "base": "fall",
+    "past": "fell",
+    "participle": "fallen",
+    "meaning": "caer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-cut",
+    "base": "cut",
+    "past": "cut",
+    "participle": "cut",
+    "meaning": "cortar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-run",
+    "base": "run",
+    "past": "ran",
+    "participle": "run",
+    "meaning": "correr",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-set",
+    "base": "set",
+    "past": "set",
+    "participle": "set",
+    "meaning": "poner / ajustar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-speak",
+    "base": "speak",
+    "past": "spoke",
+    "participle": "spoken",
+    "meaning": "hablar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-grow",
+    "base": "grow",
+    "past": "grew",
+    "participle": "grown",
+    "meaning": "crecer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-win",
+    "base": "win",
+    "past": "won",
+    "participle": "won",
+    "meaning": "ganar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-understand",
+    "base": "understand",
+    "past": "understood",
+    "participle": "understood",
+    "meaning": "entender",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-draw",
+    "base": "draw",
+    "past": "drew",
+    "participle": "drawn",
+    "meaning": "dibujar / atraer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-break",
+    "base": "break",
+    "past": "broke",
+    "participle": "broken",
+    "meaning": "romper",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-spend",
+    "base": "spend",
+    "past": "spent",
+    "participle": "spent",
+    "meaning": "gastar / pasar (tiempo)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-drive",
+    "base": "drive",
+    "past": "drove",
+    "participle": "driven",
+    "meaning": "conducir / manejar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-fly",
+    "base": "fly",
+    "past": "flew",
+    "participle": "flown",
+    "meaning": "volar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-throw",
+    "base": "throw",
+    "past": "threw",
+    "participle": "thrown",
+    "meaning": "lanzar / tirar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-choose",
+    "base": "choose",
+    "past": "chose",
+    "participle": "chosen",
+    "meaning": "elegir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-eat",
+    "base": "eat",
+    "past": "ate",
+    "participle": "eaten",
+    "meaning": "comer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-drink",
+    "base": "drink",
+    "past": "drank",
+    "participle": "drunk",
+    "meaning": "beber",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sing",
+    "base": "sing",
+    "past": "sang",
+    "participle": "sung",
+    "meaning": "cantar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sleep",
+    "base": "sleep",
+    "past": "slept",
+    "participle": "slept",
+    "meaning": "dormir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-swim",
+    "base": "swim",
+    "past": "swam",
+    "participle": "swum",
+    "meaning": "nadar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-wear",
+    "base": "wear",
+    "past": "wore",
+    "participle": "worn",
+    "meaning": "llevar (ropa)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-forget",
+    "base": "forget",
+    "past": "forgot",
+    "participle": "forgotten",
+    "meaning": "olvidar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-forgive",
+    "base": "forgive",
+    "past": "forgave",
+    "participle": "forgiven",
+    "meaning": "perdonar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hide",
+    "base": "hide",
+    "past": "hid",
+    "participle": "hidden",
+    "meaning": "esconder",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hit",
+    "base": "hit",
+    "past": "hit",
+    "participle": "hit",
+    "meaning": "golpear",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hurt",
+    "base": "hurt",
+    "past": "hurt",
+    "participle": "hurt",
+    "meaning": "herir / doler",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-shut",
+    "base": "shut",
+    "past": "shut",
+    "participle": "shut",
+    "meaning": "cerrar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-cost",
+    "base": "cost",
+    "past": "cost",
+    "participle": "cost",
+    "meaning": "costar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-rise",
+    "base": "rise",
+    "past": "rose",
+    "participle": "risen",
+    "meaning": "subir / levantarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-shine",
+    "base": "shine",
+    "past": "shone",
+    "participle": "shone",
+    "meaning": "brillar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-shoot",
+    "base": "shoot",
+    "past": "shot",
+    "participle": "shot",
+    "meaning": "disparar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-show",
+    "base": "show",
+    "past": "showed",
+    "participle": "shown",
+    "meaning": "mostrar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-steal",
+    "base": "steal",
+    "past": "stole",
+    "participle": "stolen",
+    "meaning": "robar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-teach",
+    "base": "teach",
+    "past": "taught",
+    "participle": "taught",
+    "meaning": "enseñar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-catch",
+    "base": "catch",
+    "past": "caught",
+    "participle": "caught",
+    "meaning": "atrapar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-fight",
+    "base": "fight",
+    "past": "fought",
+    "participle": "fought",
+    "meaning": "pelear / luchar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bite",
+    "base": "bite",
+    "past": "bit",
+    "participle": "bitten",
+    "meaning": "morder",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-blow",
+    "base": "blow",
+    "past": "blew",
+    "participle": "blown",
+    "meaning": "soplar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-feed",
+    "base": "feed",
+    "past": "fed",
+    "participle": "fed",
+    "meaning": "alimentar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bend",
+    "base": "bend",
+    "past": "bent",
+    "participle": "bent",
+    "meaning": "doblar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bet",
+    "base": "bet",
+    "past": "bet",
+    "participle": "bet",
+    "meaning": "apostar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bleed",
+    "base": "bleed",
+    "past": "bled",
+    "participle": "bled",
+    "meaning": "sangrar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-dig",
+    "base": "dig",
+    "past": "dug",
+    "participle": "dug",
+    "meaning": "cavar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-hang",
+    "base": "hang",
+    "past": "hung",
+    "participle": "hung",
+    "meaning": "colgar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-lay",
+    "base": "lay",
+    "past": "laid",
+    "participle": "laid",
+    "meaning": "poner / acostar (algo)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-lead",
+    "base": "lead",
+    "past": "led",
+    "participle": "led",
+    "meaning": "liderar / guiar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-lend",
+    "base": "lend",
+    "past": "lent",
+    "participle": "lent",
+    "meaning": "prestar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-lie",
+    "base": "lie",
+    "past": "lay",
+    "participle": "lain",
+    "meaning": "yacer / estar acostado",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-ride",
+    "base": "ride",
+    "past": "rode",
+    "participle": "ridden",
+    "meaning": "montar / viajar en",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-ring",
+    "base": "ring",
+    "past": "rang",
+    "participle": "rung",
+    "meaning": "sonar (teléfono, campana)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-seek",
+    "base": "seek",
+    "past": "sought",
+    "participle": "sought",
+    "meaning": "buscar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sell",
+    "base": "sell",
+    "past": "sold",
+    "participle": "sold",
+    "meaning": "vender",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-shake",
+    "base": "shake",
+    "past": "shook",
+    "participle": "shaken",
+    "meaning": "agitar / sacudir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-spread",
+    "base": "spread",
+    "past": "spread",
+    "participle": "spread",
+    "meaning": "extender / esparcir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-stick",
+    "base": "stick",
+    "past": "stuck",
+    "participle": "stuck",
+    "meaning": "pegar / quedarse atascado",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-strike",
+    "base": "strike",
+    "past": "struck",
+    "participle": "struck",
+    "meaning": "golpear / hacer huelga",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-swing",
+    "base": "swing",
+    "past": "swung",
+    "participle": "swung",
+    "meaning": "balancear",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sink",
+    "base": "sink",
+    "past": "sank",
+    "participle": "sunk",
+    "meaning": "hundir / hundirse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sweep",
+    "base": "sweep",
+    "past": "swept",
+    "participle": "swept",
+    "meaning": "barrer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-deal",
+    "base": "deal",
+    "past": "dealt",
+    "participle": "dealt",
+    "meaning": "tratar / negociar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-freeze",
+    "base": "freeze",
+    "past": "froze",
+    "participle": "frozen",
+    "meaning": "congelar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-tear",
+    "base": "tear",
+    "past": "tore",
+    "participle": "torn",
+    "meaning": "rasgar / romper",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-wake",
+    "base": "wake",
+    "past": "woke",
+    "participle": "woken",
+    "meaning": "despertar(se)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-weep",
+    "base": "weep",
+    "past": "wept",
+    "participle": "wept",
+    "meaning": "llorar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-wind",
+    "base": "wind",
+    "past": "wound",
+    "participle": "wound",
+    "meaning": "enrollar / dar cuerda",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-withdraw",
+    "base": "withdraw",
+    "past": "withdrew",
+    "participle": "withdrawn",
+    "meaning": "retirar(se)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-arise",
+    "base": "arise",
+    "past": "arose",
+    "participle": "arisen",
+    "meaning": "surgir / levantarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bear",
+    "base": "bear",
+    "past": "bore",
+    "participle": "borne",
+    "meaning": "soportar / dar a luz",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-beat",
+    "base": "beat",
+    "past": "beat",
+    "participle": "beaten",
+    "meaning": "golpear / vencer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-bind",
+    "base": "bind",
+    "past": "bound",
+    "participle": "bound",
+    "meaning": "atar / vincular",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-breed",
+    "base": "breed",
+    "past": "bred",
+    "participle": "bred",
+    "meaning": "criar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-burst",
+    "base": "burst",
+    "past": "burst",
+    "participle": "burst",
+    "meaning": "estallar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-cast",
+    "base": "cast",
+    "past": "cast",
+    "participle": "cast",
+    "meaning": "lanzar / echar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-cling",
+    "base": "cling",
+    "past": "clung",
+    "participle": "clung",
+    "meaning": "aferrarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-creep",
+    "base": "creep",
+    "past": "crept",
+    "participle": "crept",
+    "meaning": "arrastrarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-flee",
+    "base": "flee",
+    "past": "fled",
+    "participle": "fled",
+    "meaning": "huir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-fling",
+    "base": "fling",
+    "past": "flung",
+    "participle": "flung",
+    "meaning": "lanzar con fuerza",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-forbid",
+    "base": "forbid",
+    "past": "forbade",
+    "participle": "forbidden",
+    "meaning": "prohibir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-grind",
+    "base": "grind",
+    "past": "ground",
+    "participle": "ground",
+    "meaning": "moler",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-kneel",
+    "base": "kneel",
+    "past": "knelt",
+    "participle": "knelt",
+    "meaning": "arrodillarse",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-light",
+    "base": "light",
+    "past": "lit",
+    "participle": "lit",
+    "meaning": "encender / iluminar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-overcome",
+    "base": "overcome",
+    "past": "overcame",
+    "participle": "overcome",
+    "meaning": "superar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-prove",
+    "base": "prove",
+    "past": "proved",
+    "participle": "proven",
+    "meaning": "probar / demostrar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-quit",
+    "base": "quit",
+    "past": "quit",
+    "participle": "quit",
+    "meaning": "dejar / renunciar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-rebuild",
+    "base": "rebuild",
+    "past": "rebuilt",
+    "participle": "rebuilt",
+    "meaning": "reconstruir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-rid",
+    "base": "rid",
+    "past": "rid",
+    "participle": "rid",
+    "meaning": "librar(se) de",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-slide",
+    "base": "slide",
+    "past": "slid",
+    "participle": "slid",
+    "meaning": "deslizar(se)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sling",
+    "base": "sling",
+    "past": "slung",
+    "participle": "slung",
+    "meaning": "lanzar / colgar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-spin",
+    "base": "spin",
+    "past": "spun",
+    "participle": "spun",
+    "meaning": "girar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-spit",
+    "base": "spit",
+    "past": "spat",
+    "participle": "spat",
+    "meaning": "escupir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-split",
+    "base": "split",
+    "past": "split",
+    "participle": "split",
+    "meaning": "dividir / partir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-spring",
+    "base": "spring",
+    "past": "sprang",
+    "participle": "sprung",
+    "meaning": "saltar / brotar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-sting",
+    "base": "sting",
+    "past": "stung",
+    "participle": "stung",
+    "meaning": "picar (insecto)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-stink",
+    "base": "stink",
+    "past": "stank",
+    "participle": "stunk",
+    "meaning": "apestar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-swear",
+    "base": "swear",
+    "past": "swore",
+    "participle": "sworn",
+    "meaning": "jurar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-swell",
+    "base": "swell",
+    "past": "swelled",
+    "participle": "swollen",
+    "meaning": "hinchar(se)",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-thrust",
+    "base": "thrust",
+    "past": "thrust",
+    "participle": "thrust",
+    "meaning": "empujar con fuerza",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-tread",
+    "base": "tread",
+    "past": "trod",
+    "participle": "trodden",
+    "meaning": "pisar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-undertake",
+    "base": "undertake",
+    "past": "undertook",
+    "participle": "undertaken",
+    "meaning": "emprender",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-upset",
+    "base": "upset",
+    "past": "upset",
+    "participle": "upset",
+    "meaning": "molestar / volcar",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-weave",
+    "base": "weave",
+    "past": "wove",
+    "participle": "woven",
+    "meaning": "tejer",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-withhold",
+    "base": "withhold",
+    "past": "withheld",
+    "participle": "withheld",
+    "meaning": "retener",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-withstand",
+    "base": "withstand",
+    "past": "withstood",
+    "participle": "withstood",
+    "meaning": "resistir",
+    "kind": "irregular"
+  },
+  {
+    "id": "irregular-wring",
+    "base": "wring",
+    "past": "wrung",
+    "participle": "wrung",
+    "meaning": "escurrir / retorcer",
+    "kind": "irregular"
+  },
+  {
+    "id": "variants-burn",
+    "base": "burn",
+    "past": "burned / burnt",
+    "participle": "burned / burnt",
+    "meaning": "quemar",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-dream",
+    "base": "dream",
+    "past": "dreamed / dreamt",
+    "participle": "dreamed / dreamt",
+    "meaning": "soñar",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-learn",
+    "base": "learn",
+    "past": "learned / learnt",
+    "participle": "learned / learnt",
+    "meaning": "aprender",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-lean",
+    "base": "lean",
+    "past": "leaned / leant",
+    "participle": "leaned / leant",
+    "meaning": "inclinarse",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-leap",
+    "base": "leap",
+    "past": "leaped / leapt",
+    "participle": "leaped / leapt",
+    "meaning": "saltar",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-smell",
+    "base": "smell",
+    "past": "smelled / smelt",
+    "participle": "smelled / smelt",
+    "meaning": "oler",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-spell",
+    "base": "spell",
+    "past": "spelled / spelt",
+    "participle": "spelled / spelt",
+    "meaning": "deletrear",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-spill",
+    "base": "spill",
+    "past": "spilled / spilt",
+    "participle": "spilled / spilt",
+    "meaning": "derramar",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-spoil",
+    "base": "spoil",
+    "past": "spoiled / spoilt",
+    "participle": "spoiled / spoilt",
+    "meaning": "estropear / echar a perder",
+    "kind": "variants"
+  },
+  {
+    "id": "variants-dive",
+    "base": "dive",
+    "past": "dived / dove",
+    "participle": "dived",
+    "meaning": "bucear / zambullirse",
+    "kind": "variants"
+  },
+  {
+    "id": "regular-accept",
+    "base": "accept",
+    "past": "accepted",
+    "participle": "accepted",
+    "meaning": "aceptar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-add",
+    "base": "add",
+    "past": "added",
+    "participle": "added",
+    "meaning": "sumar / añadir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-admire",
+    "base": "admire",
+    "past": "admired",
+    "participle": "admired",
+    "meaning": "admirar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-admit",
+    "base": "admit",
+    "past": "admitted",
+    "participle": "admitted",
+    "meaning": "admitir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-age",
+    "base": "age",
+    "past": "aged",
+    "participle": "aged",
+    "meaning": "envejecer",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-approach",
+    "base": "approach",
+    "past": "approached",
+    "participle": "approached",
+    "meaning": "acercarse / acerar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-bake",
+    "base": "bake",
+    "past": "baked",
+    "participle": "baked",
+    "meaning": "hornear",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-betray",
+    "base": "betray",
+    "past": "betrayed",
+    "participle": "betrayed",
+    "meaning": "traicionar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-call",
+    "base": "call",
+    "past": "called",
+    "participle": "called",
+    "meaning": "llamar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-charge",
+    "base": "charge",
+    "past": "charged",
+    "participle": "charged",
+    "meaning": "cargar (cobrar / cargar batería)",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-check",
+    "base": "check",
+    "past": "checked",
+    "participle": "checked",
+    "meaning": "revisar / verificar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-commute",
+    "base": "commute",
+    "past": "commuted",
+    "participle": "commuted",
+    "meaning": "viajar al trabajo",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-decrease",
+    "base": "decrease",
+    "past": "decreased",
+    "participle": "decreased",
+    "meaning": "bajar / disminuir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-distance",
+    "base": "distance",
+    "past": "distanced",
+    "participle": "distanced",
+    "meaning": "alejar(se)",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-divide",
+    "base": "divide",
+    "past": "divided",
+    "participle": "divided",
+    "meaning": "dividir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-empty",
+    "base": "empty",
+    "past": "emptied",
+    "participle": "emptied",
+    "meaning": "vaciar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-fatten",
+    "base": "fatten",
+    "past": "fattened",
+    "participle": "fattened",
+    "meaning": "engordar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-glance",
+    "base": "glance",
+    "past": "glanced",
+    "participle": "glanced",
+    "meaning": "echar un vistazo",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-help",
+    "base": "help",
+    "past": "helped",
+    "participle": "helped",
+    "meaning": "ayudar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-hook",
+    "base": "hook",
+    "past": "hooked",
+    "participle": "hooked",
+    "meaning": "enganchar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-increase",
+    "base": "increase",
+    "past": "increased",
+    "participle": "increased",
+    "meaning": "subir / aumentar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-inhabit",
+    "base": "inhabit",
+    "past": "inhabited",
+    "participle": "inhabited",
+    "meaning": "habitar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-irritate",
+    "base": "irritate",
+    "past": "irritated",
+    "participle": "irritated",
+    "meaning": "irritar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-last",
+    "base": "last",
+    "past": "lasted",
+    "participle": "lasted",
+    "meaning": "durar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-load",
+    "base": "load",
+    "past": "loaded",
+    "participle": "loaded",
+    "meaning": "cargar (llenar / subir carga)",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-measure",
+    "base": "measure",
+    "past": "measured",
+    "participle": "measured",
+    "meaning": "medir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-mock",
+    "base": "mock",
+    "past": "mocked",
+    "participle": "mocked",
+    "meaning": "burlarse / imitar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-move away",
+    "base": "move away",
+    "past": "moved away",
+    "participle": "moved away",
+    "meaning": "alejarse",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-multiply",
+    "base": "multiply",
+    "past": "multiplied",
+    "participle": "multiplied",
+    "meaning": "multiplicar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-need",
+    "base": "need",
+    "past": "needed",
+    "participle": "needed",
+    "meaning": "necesitar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-open",
+    "base": "open",
+    "past": "opened",
+    "participle": "opened",
+    "meaning": "abrir / destapar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-overvalue",
+    "base": "overvalue",
+    "past": "overvalued",
+    "participle": "overvalued",
+    "meaning": "sobrevalorar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-owe",
+    "base": "owe",
+    "past": "owed",
+    "participle": "owed",
+    "meaning": "deber (dinero o un favor)",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-perform",
+    "base": "perform",
+    "past": "performed",
+    "participle": "performed",
+    "meaning": "rendir / actuar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-prioritize",
+    "base": "prioritize",
+    "past": "prioritized",
+    "participle": "prioritized",
+    "meaning": "priorizar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-realize",
+    "base": "realize",
+    "past": "realized",
+    "participle": "realized",
+    "meaning": "darse cuenta",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-remain",
+    "base": "remain",
+    "past": "remained",
+    "participle": "remained",
+    "meaning": "quedar / permanecer",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-remove",
+    "base": "remove",
+    "past": "removed",
+    "participle": "removed",
+    "meaning": "remover / quitar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-rent",
+    "base": "rent",
+    "past": "rented",
+    "participle": "rented",
+    "meaning": "alquilar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-savor",
+    "base": "savor",
+    "past": "savored",
+    "participle": "savored",
+    "meaning": "saborear",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-scold",
+    "base": "scold",
+    "past": "scolded",
+    "participle": "scolded",
+    "meaning": "regañar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-sharpen",
+    "base": "sharpen",
+    "past": "sharpened",
+    "participle": "sharpened",
+    "meaning": "afilar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-slim",
+    "base": "slim",
+    "past": "slimmed",
+    "participle": "slimmed",
+    "meaning": "adelgazar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-stay",
+    "base": "stay",
+    "past": "stayed",
+    "participle": "stayed",
+    "meaning": "quedarse",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-stir",
+    "base": "stir",
+    "past": "stirred",
+    "participle": "stirred",
+    "meaning": "remover / revolver",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-strengthen",
+    "base": "strengthen",
+    "past": "strengthened",
+    "participle": "strengthened",
+    "meaning": "fortalecer",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-subtract",
+    "base": "subtract",
+    "past": "subtracted",
+    "participle": "subtracted",
+    "meaning": "restar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-support",
+    "base": "support",
+    "past": "supported",
+    "participle": "supported",
+    "meaning": "apoyar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-taste",
+    "base": "taste",
+    "past": "tasted",
+    "participle": "tasted",
+    "meaning": "saborear / probar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-thrive",
+    "base": "thrive",
+    "past": "thrived",
+    "participle": "thrived",
+    "meaning": "prosperar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-track",
+    "base": "track",
+    "past": "tracked",
+    "participle": "tracked",
+    "meaning": "rastrear / seguir",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-try",
+    "base": "try",
+    "past": "tried",
+    "participle": "tried",
+    "meaning": "intentar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-uncover",
+    "base": "uncover",
+    "past": "uncovered",
+    "participle": "uncovered",
+    "meaning": "destapar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-undervalue",
+    "base": "undervalue",
+    "past": "undervalued",
+    "participle": "undervalued",
+    "meaning": "infravalorar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-use",
+    "base": "use",
+    "past": "used",
+    "participle": "used",
+    "meaning": "usar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-walk",
+    "base": "walk",
+    "past": "walked",
+    "participle": "walked",
+    "meaning": "caminar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-want",
+    "base": "want",
+    "past": "wanted",
+    "participle": "wanted",
+    "meaning": "querer",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-watch",
+    "base": "watch",
+    "past": "watched",
+    "participle": "watched",
+    "meaning": "mirar / observar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-wither",
+    "base": "wither",
+    "past": "withered",
+    "participle": "withered",
+    "meaning": "marchitarse",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-work",
+    "base": "work",
+    "past": "worked",
+    "participle": "worked",
+    "meaning": "trabajar",
+    "kind": "regular"
+  },
+  {
+    "id": "regular-yield",
+    "base": "yield",
+    "past": "yielded",
+    "participle": "yielded",
+    "meaning": "rendir / producir",
+    "kind": "regular"
+  }
+]

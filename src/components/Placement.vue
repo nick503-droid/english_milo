@@ -1,0 +1,24 @@
+<script setup lang="ts">
+import {computed,onBeforeUnmount,toRefs,watch,nextTick} from 'vue'
+import {Volume2,ArrowRight,Check,Compass,Headphones} from 'lucide-vue-next'
+import {placementQuestions,levels} from '../lib/content'
+import {assessPlacement,state,save} from '../lib/learning'
+import {speak,stopAudio,audioState} from '../lib/audio'
+import Mascot from './Mascot.vue'
+import {useCheckpoint} from '../lib/checkpoint'
+defineProps<{onboarding?:boolean}>()
+const emit=defineEmits<{close:[];complete:[result:ReturnType<typeof assessPlacement>]}>()
+const create=()=>({started:false,index:0,answers:[] as (number|null)[],selected:null as number|null,done:false,audioHeard:false,accepted:false})
+const {session:r,clear}=useCheckpoint('placement.v2',create,v=>v.accepted,(v):v is ReturnType<typeof create>=>Boolean(v&&typeof v==='object'&&Array.isArray((v as ReturnType<typeof create>).answers)&&Number.isInteger((v as ReturnType<typeof create>).index)&&(v as ReturnType<typeof create>).index>=0&&(v as ReturnType<typeof create>).index<placementQuestions.length))
+const {started,index,answers,selected,done,audioHeard}=toRefs(r)
+const q=computed(()=>placementQuestions[index.value]!);const result=computed(()=>assessPlacement(placementQuestions,answers.value))
+watch(()=>[r.index,r.started,r.done],()=>nextTick(()=>document.querySelector('.modal')?.scrollTo({top:0,behavior:'instant'})))
+function next(){if(q.value.skill==='listening'&&!audioHeard.value&&selected.value!==null)return;answers.value.push(selected.value);selected.value=null;audioHeard.value=false;stopAudio();if(index.value+1===placementQuestions.length){done.value=true;state.placement=result.value;save()}else index.value++}
+function apply(){state.level=result.value.level;state.profile.levelSource='test';r.accepted=true;clear();save();emit('complete',result.value);emit('close')}
+function discard(){r.accepted=true;clear();emit('close')}
+async function listen(){audioHeard.value=await speak(q.value.audio!)}
+onBeforeUnmount(stopAudio)
+</script>
+<template><div v-if="!started" class="placement-intro"><div class="intro-icon"><Compass :size="32"/></div><span class="eyebrow">ENCUENTRA TU PUNTO DE PARTIDA</span><h3>Un pequeño vistazo<br/>a tu inglés.</h3><p>12 preguntas de vocabulario, gramática y comprensión auditiva. Sin cronómetro y sin presión.</p><div class="info-box"><Headphones :size="20"/><span>Activa el sonido para las preguntas de escucha. Puedes indicar «No lo sé» en cualquier pregunta.</span></div><p class="fine-print">El resultado es orientativo. No es una certificación y no evalúa conversación ni pronunciación. Todos los temas seguirán abiertos.</p><button class="btn primary" @click="started=true">Comenzar prueba<ArrowRight :size="18"/></button></div>
+<div v-else-if="done" class="placement-result"><div class="result-mascot"><Mascot mood="celebrate" :still="state.reducedMotion"/></div><span class="eyebrow">TU PUNTO DE PARTIDA SUGERIDO</span><h3>{{levels.find(l=>l.id===result.level)?.label}}</h3><p>{{result.correct}} de {{result.total}} respuestas correctas. Puedes explorar cualquier nivel.</p><div class="skill-results"><div v-for="(skill,key) in result.skills" :key="key"><span>{{key==='grammar'?'Gramática':key==='listening'?'Escucha':'Vocabulario'}}</span><div class="progress-track"><div :style="{width:`${skill.correct/skill.total*100}%`}"></div></div><b>{{skill.correct}}/{{skill.total}}</b></div></div><p class="fine-print">Una muestra breve para orientarte; la pronunciación y la conversación no se evaluaron.</p><div class="button-row"><button class="btn secondary" @click="discard">Mantener mi nivel</button><button class="btn primary" @click="apply">{{onboarding?'Ver mi guía sugerida':'Usar recomendación'}}<Check :size="17"/></button></div></div>
+<div v-else class="placement-question"><div class="lesson-subhead"><span>{{q.skill==='listening'?'Comprensión auditiva':q.skill==='grammar'?'Gramática':'Vocabulario'}}</span><span>{{index+1}} / {{placementQuestions.length}}</span></div><div class="progress-track"><div :style="{width:`${index/placementQuestions.length*100}%`}"></div></div><button v-if="q.audio" class="listen-large" @click="listen"><Volume2 :size="28"/>Escuchar frase</button><h3>{{q.prompt}}</h3><div class="answer-options"><button v-for="(answer,i) in q.options" :key="answer" :class="{chosen:selected===i}" :disabled="q.skill==='listening'&&!audioHeard" @click="selected=i"><span>{{String.fromCharCode(65+i)}}</span>{{answer}}<Check v-if="selected===i" :size="18"/></button></div><p v-if="audioState.error" class="error-note">{{audioState.error}}</p><footer class="lesson-footer"><button class="text-link" @click="selected=null;next()">No lo sé / omitir</button><button class="btn primary" :disabled="selected===null" @click="next">{{index===11?'Ver resultado':'Continuar'}}<ArrowRight :size="17"/></button></footer></div></template>

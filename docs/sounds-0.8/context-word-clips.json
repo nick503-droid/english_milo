@@ -1,0 +1,100 @@
+{
+  "ship": {
+    "voice": "af_nicole",
+    "sourceText": "I say ship.",
+    "start": 0.525,
+    "end": 0.905,
+    "independentPhoneMatch": 1.0
+  },
+  "fish": {
+    "voice": "am_michael",
+    "sourceText": "I say fish.",
+    "start": 0.625,
+    "end": 1.025,
+    "independentPhoneMatch": 1.0
+  },
+  "sit": {
+    "voice": "af_bella",
+    "sourceText": "sit is my word.",
+    "start": 0.025,
+    "end": 0.265,
+    "independentPhoneMatch": 1.0
+  },
+  "sofa": {
+    "voice": "am_michael",
+    "sourceText": "I say sofa.",
+    "start": 0.605,
+    "end": 1.125,
+    "independentPhoneMatch": 1.0
+  },
+  "pull": {
+    "voice": "af_sarah",
+    "sourceText": "pull is my word.",
+    "start": 0,
+    "end": 0.305,
+    "independentPhoneMatch": 1.0
+  },
+  "head": {
+    "voice": "am_michael",
+    "sourceText": "head is my word.",
+    "start": 0.085,
+    "end": 0.405,
+    "independentPhoneMatch": 1.0
+  },
+  "ball": {
+    "voice": "af_nicole",
+    "sourceText": "I say ball.",
+    "start": 0.485,
+    "end": 0.905,
+    "independentPhoneMatch": 1.0
+  },
+  "robot": {
+    "voice": "af_sarah",
+    "sourceText": "The word is robot.",
+    "start": 0.645,
+    "end": 1.225,
+    "independentPhoneMatch": 1.0
+  },
+  "key": {
+    "voice": "am_michael",
+    "sourceText": "I say key.",
+    "start": 0.605,
+    "end": 0.845,
+    "independentPhoneMatch": 1.0
+  },
+  "easy": {
+    "voice": "am_michael",
+    "sourceText": "I say easy.",
+    "start": 0.705,
+    "end": 1.065,
+    "independentPhoneMatch": 1.0
+  },
+  "thick": {
+    "voice": "am_michael",
+    "sourceText": "thick is my word.",
+    "start": 0.085,
+    "end": 0.385,
+    "independentPhoneMatch": 1.0
+  },
+  "six": {
+    "voice": "am_michael",
+    "sourceText": "I say six.",
+    "start": 0.605,
+    "end": 1.045,
+    "independentPhoneMatch": 1.0
+  },
+  "push": {
+    "voice": "af_bella",
+    "sourceText": "I say push.",
+    "start": 0.365,
+    "end": 0.765,
+    "independentPhoneMatch": 1.0
+  },
+  "bed": {
+    "voice": "am_michael",
+    "sourceText": "bed is my word.",
+    "start": 0.085,
+    "end": 0.365,
+    "independentPhoneMatch": 1.0
+  }
+}

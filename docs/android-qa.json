@@ -1,0 +1,30 @@
+{
+  "version": "0.5.0",
+  "topics": 18,
+  "studyAreas": 4,
+  "firstInstallWelcome": true,
+  "grammar": {
+    "units": 12,
+    "plan": true,
+    "reading": true,
+    "listening": true,
+    "orderByTouch": true,
+    "writing": true,
+    "resume": true
+  },
+  "verbFormsAndResume": true,
+  "meaningChoices": true,
+  "overflow": false,
+  "modelReady": true,
+  "naturalVoice": {
+    "duration": 0.954333,
+    "sampleRate": 24000,
+    "error": null
+  },
+  "slowRate": 0.78,
+  "slowPreservesPitch": true,
+  "microphonePermissionAndCapture": true,
+  "backButton": true,
+  "device": "Lumo_QA_API35 API 35",
+  "note": "No real human speech input tested."
+}

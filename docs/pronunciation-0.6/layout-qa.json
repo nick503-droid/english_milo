@@ -1,0 +1,77 @@
+{
+  "report": [
+    {
+      "stem": "mother",
+      "width": 320,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "mother",
+      "width": 390,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "mother",
+      "width": 768,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "mother",
+      "width": 1440,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "father",
+      "width": 320,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "father",
+      "width": 390,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "father",
+      "width": 768,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    },
+    {
+      "stem": "father",
+      "width": 1440,
+      "bodyOverflow": false,
+      "dialogOverflow": false,
+      "panelOverflow": false,
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "fragment": {
+    "src": "http://127.0.0.1:4173/audio/mother.wav",
+    "time": 0.261642,
+    "rate": 0.8,
+    "preservesPitch": true,
+    "stopped": true
+  },
+  "detailsDisclosure": true
+}

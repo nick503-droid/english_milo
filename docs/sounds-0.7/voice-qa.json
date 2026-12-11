@@ -1,0 +1,17 @@
+{
+  "fragment": {
+    "src": "/audio/these.wav",
+    "rate": 0.8,
+    "position": 0.286936,
+    "paused": true
+  },
+  "score": "100%",
+  "otherExamples": [
+    "weather",
+    "together"
+  ],
+  "highlightedLetters": true,
+  "browserBackReturnsToLibrary": true,
+  "errors": [],
+  "syntheticAudio": true
+}

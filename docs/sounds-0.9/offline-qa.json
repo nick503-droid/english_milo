@@ -1,0 +1,8 @@
+{
+  "offlineReload": true,
+  "newWordAudio": true,
+  "wordOnlyContrastAsset": "/audio/math.wav",
+  "expandedReadingAudio": true,
+  "localEngineReadyOffline": true,
+  "syntheticPlaybackOnly": true
+}

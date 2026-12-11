@@ -1,0 +1,14 @@
+{
+  "version": "0.6.0",
+  "device": "Lumo_QA_API35",
+  "updatedWithoutClearingData": true,
+  "profileAndGrammarPreserved": true,
+  "modelPreparedSeconds": 7.324,
+  "totalTestSeconds": 24.104,
+  "positive": "100%",
+  "negative": "60%",
+  "microphoneCapture": true,
+  "captureFeedback": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\nHagamos una toma más clara.\n\nTu voz llegó demasiado bajita o breve. Acércate un poco al micrófono y vuelve a intentarlo.\n\nEscuchar antes de repetir",
+  "physicalPhoneTested": false,
+  "humanSpeechTested": false
+}

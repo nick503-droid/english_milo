@@ -1,0 +1,49 @@
+{
+  "repo": "speech31/wav2vec2-large-english-TIMIT-phoneme_v3",
+  "revision": "863ed9daecf6934033db56ad4b678cbc0844c15f",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "file": "pytorch_model.bin",
+      "sha256": "b5a58d9e54612bdd8f4d7bbbd4a33751bdc9e72f85d92495b4483559217739f8",
+      "bytes": 1262033687
+    },
+    {
+      "file": "vocab.json",
+      "sha256": "3237b73f4b2771a89ef5c7bf9fb5d0db970648f4c918edcec597aac3a73ad52b",
+      "bytes": 499
+    },
+    {
+      "file": "config.json",
+      "sha256": "97895129a0256b2d449a6bf08aab60e00549e268dc5d639742282b59f9cea16b",
+      "bytes": 2059
+    },
+    {
+      "file": "preprocessor_config.json",
+      "sha256": "8cdfd65ff4115423185a1512bdae100e2e0cd744f5b322417429944aaafd0827",
+      "bytes": 215
+    },
+    {
+      "file": "tokenizer_config.json",
+      "sha256": "cc522a25fcf6023c9e53280c8858cbfc0f7b9e0b8a6d65e0e417d6356d4e5cc1",
+      "bytes": 236
+    },
+    {
+      "file": "special_tokens_map.json",
+      "sha256": "f17f705b191ddb9aef0b42e40869d325d79b2a1e229e0d51d72698b5d3e4fc90",
+      "bytes": 96
+    },
+    {
+      "file": "README.md",
+      "sha256": "e6f2f34aff26204c2a2f8f0d92d5f281ef9a9fd082f0a18010f87c9d61c2c274",
+      "bytes": 1755
+    }
+  ],
+  "runtime": "onnxruntime-web 1.23.2 (MIT)",
+  "format": "ONNX opset17, MatMulNBits Q4 symmetric block32",
+  "bytes": 241205427,
+  "sha256": "6dd0a1f960458a63d954f52d1cfac759f6aa4b10518a02c42e89afc6a5f81122",
+  "dictionary": "cmudict 1.1.3, CMU BSD-style license; mapped ARPAbet to model phones",
+  "expectedPhones": "dictionary-derived, not learner-derived",
+  "modelPurpose": "phoneme recognition; practice scoring heuristic is app-specific and not human-calibrated"
+}

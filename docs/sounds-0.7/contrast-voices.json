@@ -1,0 +1,377 @@
+[
+  {
+    "id": "th-air",
+    "voice": "af_bella",
+    "words": [
+      "thin",
+      "tin"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "th-voice",
+    "voice": "af_bella",
+    "words": [
+      "then",
+      "den"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "short-i",
+    "voice": "am_michael",
+    "words": [
+      "ship",
+      "sheep"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "long-ee",
+    "voice": "am_michael",
+    "words": [
+      "sheep",
+      "ship"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "open-a",
+    "voice": "af_heart",
+    "words": [
+      "cat",
+      "cut"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "central-u",
+    "voice": "af_heart",
+    "words": [
+      "cut",
+      "cat"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "schwa",
+    "voice": "af_bella",
+    "words": [
+      "about",
+      "away"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "short-oo",
+    "voice": "af_bella",
+    "words": [
+      "pull",
+      "pool"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "long-oo",
+    "voice": "af_heart",
+    "words": [
+      "pool",
+      "pull"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "short-e",
+    "voice": "af_nicole",
+    "words": [
+      "pen",
+      "pin"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "english-r",
+    "voice": "am_michael",
+    "words": [
+      "right",
+      "light"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "v-voice",
+    "voice": "af_heart",
+    "words": [
+      "van",
+      "fan"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "f-air",
+    "voice": "af_heart",
+    "words": [
+      "fan",
+      "van"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "sh",
+    "voice": "am_michael",
+    "words": [
+      "ship",
+      "chip"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "ch",
+    "voice": "am_michael",
+    "words": [
+      "cheap",
+      "sheep"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "j-voice",
+    "voice": "af_bella",
+    "words": [
+      "jeep",
+      "cheap"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "ng",
+    "voice": "af_bella",
+    "words": [
+      "thin",
+      "thing"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "h-air",
+    "voice": "af_heart",
+    "words": [
+      "hat",
+      "at"
+    ],
+    "dictionaryPhoneFit": [
+      0.6666666666666667,
+      0.5
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "w-glide",
+    "voice": "am_michael",
+    "words": [
+      "wet",
+      "vet"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.33333333333333337
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "s-air",
+    "voice": "am_michael",
+    "words": [
+      "sip",
+      "zip"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "z-voice",
+    "voice": "am_michael",
+    "words": [
+      "zip",
+      "sip"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "m-nasal",
+    "voice": "af_heart",
+    "words": [
+      "mouse",
+      "house"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "b-voice",
+    "voice": "af_bella",
+    "words": [
+      "berry",
+      "very"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "p-pop",
+    "voice": "am_michael",
+    "words": [
+      "pea",
+      "bee"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      1.0
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  },
+  {
+    "id": "er-vowel",
+    "voice": "am_michael",
+    "words": [
+      "bird",
+      "bed"
+    ],
+    "dictionaryPhoneFit": [
+      1.0,
+      0.6666666666666667
+    ],
+    "differentDecodedSequences": true,
+    "speed": 0.96,
+    "carrier": "I say ..."
+  }
+]

@@ -1,0 +1,207 @@
+{
+  "syntheticOnly": true,
+  "humanAccuracyMeasured": false,
+  "results": [
+    {
+      "id": "male-mother",
+      "spoken": "mother",
+      "voice": "am_michael",
+      "expected": "mother",
+      "score": 100,
+      "passed": true,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOU DID IT!\n\nmother\n\n100%\nesta práctica\n¡100 %! Lo lograste.\n\nAmazing! Todos los sonidos alcanzaron el objetivo de esta práctica. Disfruta tu pequeña victoria.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\nEntender este resultado"
+    },
+    {
+      "id": "bella-mother",
+      "spoken": "mother",
+      "voice": "af_bella",
+      "expected": "mother",
+      "score": 100,
+      "passed": true,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOU DID IT!\n\nmother\n\n100%\nesta práctica\n¡100 %! Lo lograste.\n\nAmazing! Todos los sonidos alcanzaron el objetivo de esta práctica. Disfruta tu pequeña victoria.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\nEntender este resultado"
+    },
+    {
+      "id": "nicole-mother",
+      "spoken": "mother",
+      "voice": "af_nicole",
+      "expected": "mother",
+      "score": 100,
+      "passed": true,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOU DID IT!\n\nmother\n\n100%\nesta práctica\n¡100 %! Lo lograste.\n\nAmazing! Todos los sonidos alcanzaron el objetivo de esta práctica. Disfruta tu pequeña victoria.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\nEntender este resultado"
+    },
+    {
+      "id": "adam-mother",
+      "spoken": "mother",
+      "voice": "am_adam",
+      "expected": "mother",
+      "score": 100,
+      "passed": true,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOU DID IT!\n\nmother\n\n100%\nesta práctica\n¡100 %! Lo lograste.\n\nAmazing! Todos los sonidos alcanzaron el objetivo de esta práctica. Disfruta tu pequeña victoria.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\nEntender este resultado"
+    },
+    {
+      "id": "hey-mother",
+      "spoken": "hey mother",
+      "voice": "af_heart",
+      "expected": "mother",
+      "score": 66,
+      "passed": false,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n66%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\n\nDistinguimos sonidos adicionales. Intenta decir solo la palabra o frase de la pantalla, con una pausa antes y después.\n\nEntender este resultado"
+    },
+    {
+      "id": "twice-mother",
+      "spoken": "mother mother",
+      "voice": "af_heart",
+      "expected": "mother",
+      "score": 55,
+      "passed": false,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n55%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\n\nDistinguimos sonidos adicionales. Intenta decir solo la palabra o frase de la pantalla, con una pausa antes y después.\n\nEntender este resultado"
+    },
+    {
+      "id": "mutter",
+      "spoken": "mutter",
+      "voice": "af_heart",
+      "expected": "mother",
+      "score": 83,
+      "passed": false,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/14 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n83%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n· ¡Subiste 28 puntos!\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n14 %\n/ə/\n100 %\n/ɹ/\n100 %\n/ð/\nUN DETALLE PARA PRACTICAR\nTH con voz\n\nAcerca la punta de la lengua a los dientes y deja pasar aire con voz. Evita cerrar el paso como en una d.\n\nEscuchar en la palabra\nEntender este resultado"
+    },
+    {
+      "id": "father",
+      "spoken": "father",
+      "voice": "af_heart",
+      "expected": "mother",
+      "score": 60,
+      "passed": false,
+      "phones": [
+        "/m/0 %",
+        "/ʌ/0 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n60%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n0 %\n/ʌ/\n0 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\n/m/\nUN DETALLE PARA PRACTICAR\nLabios juntos y voz por la nariz\n\nCierra suavemente los labios y deja vibrar la voz. Después abre hacia la vocal, sin añadir una e al principio.\n\nEscuchar en la palabra\nEntender este resultado"
+    },
+    {
+      "id": "silence",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": null,
+      "passed": false,
+      "phones": [],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\nHagamos una toma más clara.\n\nTu voz llegó demasiado bajita o breve. Acércate un poco al micrófono y vuelve a intentarlo.\n\nEscuchar antes de repetir"
+    },
+    {
+      "id": "too-quiet",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": null,
+      "passed": false,
+      "phones": [],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\nHagamos una toma más clara.\n\nTu voz llegó demasiado bajita o breve. Acércate un poco al micrófono y vuelve a intentarlo.\n\nEscuchar antes de repetir"
+    },
+    {
+      "id": "clipped",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": null,
+      "passed": false,
+      "phones": [],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\nHagamos una toma más clara.\n\nLa grabación se saturó. Aléjate un poco del micrófono y prueba con una voz cómoda.\n\nEscuchar antes de repetir"
+    },
+    {
+      "id": "noise",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": null,
+      "passed": false,
+      "phones": [],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\nHagamos una toma más clara.\n\nNo distinguimos sonidos de voz suficientes. Prueba de nuevo con calma.\n\nEscuchar antes de repetir"
+    },
+    {
+      "id": "fast-mother",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": 34,
+      "passed": false,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/0 %",
+        "/ə/0 %",
+        "/ɹ/0 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n34%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n0 %\n/ə/\n0 %\n/ɹ/\n0 %\n/ð/\nUN DETALLE PARA PRACTICAR\nTH con voz\n\nAcerca la punta de la lengua a los dientes y deja pasar aire con voz. Evita cerrar el paso como en una d.\n\nEscuchar en la palabra\n\nDistinguimos sonidos adicionales. Intenta decir solo la palabra o frase de la pantalla, con una pausa antes y después.\n\nEntender este resultado"
+    },
+    {
+      "id": "repeated-long-mother",
+      "spoken": null,
+      "voice": null,
+      "expected": "mother",
+      "score": 35,
+      "passed": false,
+      "phones": [
+        "/m/100 %",
+        "/ʌ/100 %",
+        "/ð/100 %",
+        "/ə/100 %",
+        "/ɹ/100 %"
+      ],
+      "text": "YOUR VOICE, YOUR PROGRESS\n\nmother\n\n35%\nesta práctica\nVamos sonido por sonido.\n\nCada intento te enseña algo. Elige un sonido, escúchalo y vuelve a probar sin prisa.\n\nCOINCIDENCIA FONÉTICA ESTIMADA\n\nTu mejor práctica:\n100 %\n· ¡Subiste 1 puntos!\n\nEscucha tus sonidos\nElige uno para practicarlo\n/m/\n100 %\n/ʌ/\n100 %\n/ð/\n100 %\n/ə/\n100 %\n/ɹ/\n100 %\n\nDistinguimos sonidos adicionales. Intenta decir solo la palabra o frase de la pantalla, con una pausa antes y después.\n\nEntender este resultado"
+    }
+  ],
+  "errors": []
+}

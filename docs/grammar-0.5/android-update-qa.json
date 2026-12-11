@@ -1,0 +1,12 @@
+{
+  "version": "0.5.0",
+  "updatedWithoutClearingData": true,
+  "profilePreserved": true,
+  "grammarSessionPreserved": true,
+  "writingPreserved": true,
+  "phraseCaptureLimitSeconds": 10,
+  "microphoneCaptureAndFeedback": true,
+  "feedback": "No pude distinguir la palabra\n\nBusca un lugar tranquilo y mantén el micrófono cerca, sin taparlo.",
+  "device": "Lumo_QA_API35",
+  "humanSpeechTested": false
+}

@@ -1,0 +1,320 @@
+{
+  "report": [
+    {
+      "width": 320,
+      "stage": "plan",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "discover",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "practice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "order",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "listen",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "create",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "voice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "result",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 320,
+      "stage": "advanced",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "plan",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "discover",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "practice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "order",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "listen",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "create",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "voice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "result",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 390,
+      "stage": "advanced",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "plan",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "discover",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "practice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "order",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "listen",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "create",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "voice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "result",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 768,
+      "stage": "advanced",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "plan",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "discover",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "practice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "order",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "listen",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "create",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "voice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "result",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 820,
+      "stage": "advanced",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "plan",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "discover",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "practice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "order",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "listen",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "create",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "voice",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "result",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    },
+    {
+      "width": 1440,
+      "stage": "advanced",
+      "pageOverflow": false,
+      "dialogOverflow": false,
+      "clipped": []
+    }
+  ],
+  "errors": []
+}

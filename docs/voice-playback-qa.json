@@ -1,0 +1,23 @@
+{
+  "normal": {
+    "source": "/audio/mother.wav",
+    "duration": 0.954333,
+    "rate": 1,
+    "preservesPitch": true,
+    "error": null
+  },
+  "slow": {
+    "source": "/audio/mother.wav",
+    "duration": 0.954333,
+    "rate": 0.78,
+    "preservesPitch": true,
+    "error": null
+  },
+  "offline": {
+    "source": "/audio/mother.wav",
+    "duration": 0.954333,
+    "rate": 1,
+    "preservesPitch": true,
+    "error": null
+  }
+}
